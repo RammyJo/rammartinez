@@ -706,3 +706,17 @@
     @media(max-width:760px){.case-study{grid-template-columns:1fr}.case-copy dd{font-size:15px}.case-actions a,.filters button{min-height:44px}.hero-copy{order:1}.hero-actions{justify-content:flex-start}.hero-art{order:2}}
     @media(prefers-reduced-motion:reduce){.case-media,.proof-link{transition:none}}
   
+
+/* Keep the first and last items reachable on short phone screens. */
+.mobile-menu{overflow-y:auto;align-content:safe center;overscroll-behavior:contain}
+.menu-toggle,.mobile-nav a{min-height:44px}
+.mobile-nav a:focus-visible{opacity:1;transform:none;outline-offset:-3px}
+@media(max-height:540px){
+  .mobile-menu{padding-top:72px;padding-bottom:24px;align-content:start}
+  .mobile-nav a{padding-block:8px;font-size:clamp(22px,5vw,30px)}
+  .mobile-menu-foot{margin-top:18px}
+}
+/* On phones show the intro and actions immediately; animate decorative art only. */
+@media(max-width:760px){
+  .js.hero-go .hero-title .line>span,.js.hero-go .hero-fade{animation:none;opacity:1;transform:none}
+}
