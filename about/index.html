@@ -22,11 +22,19 @@
   <link rel="preload" href="/rammartinez/assets/merriweather-sans.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="/rammartinez/assets/lora.woff" as="font" type="font/woff" crossorigin>
   <script>try { const t=localStorage.getItem('rm-theme'); if(t==='light'||t==='dark') document.documentElement.dataset.theme=t; } catch(e) {}</script>
-  <link rel="stylesheet" href="/rammartinez/assets/portfolio.css?v=nav-20261224">
+  <link rel="stylesheet" href="/rammartinez/assets/portfolio.css?v=motion-20261224">
 </head>
 <body>
   <a class="skip-link sr-only" href="#page-content">Skip to content</a>
 
+  <div class="atmosphere" aria-hidden="true">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+    <div class="atmosphere-ring ring-a"></div>
+    <div class="atmosphere-ring ring-b"></div>
+    <div class="atmosphere-sparks"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
   <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
   <div class="veil" id="veil" aria-hidden="true"><span class="veil-label" id="veil-label"></span></div>
 
@@ -134,6 +142,7 @@
 
           <div class="hero-art" id="hero-art">
             <div class="hero-stage" id="hero-stage">
+              <div class="hero-orbit" aria-hidden="true"><i></i><i></i></div>
               <div class="glass-card">
                 <div class="card-top">
                   <span class="mono">What guides me</span>
