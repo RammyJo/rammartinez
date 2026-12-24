@@ -27,13 +27,6 @@
 <body>
   <a class="skip-link sr-only" href="#page-content">Skip to content</a>
 
-  <div class="atmosphere" aria-hidden="true">
-    <div class="blob blob-a"></div>
-    <div class="blob blob-b"></div>
-    <div class="blob blob-c"></div>
-  </div>
-  <div class="grid-lines" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
   <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
   <div class="veil" id="veil" aria-hidden="true"><span class="veil-label" id="veil-label"></span></div>
 
@@ -78,12 +71,12 @@
 
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
     <nav class="mobile-nav" aria-label="Mobile navigation">
-      <a href="/rammartinez/" data-route="home" style="--i:0"><span class="mono">00</span> Home</a>
-      <a href="/rammartinez/about/" data-route="get-to-know-me" style="--i:1"><span class="mono">01</span> About</a>
-      <a href="/rammartinez/work/" data-route="work" style="--i:2"><span class="mono">02</span> Work</a>
-      <a href="/rammartinez/ministry/" data-route="ministry" style="--i:3"><span class="mono">03</span> Ministry</a>
-      <a href="/rammartinez/skills/" data-route="skills" style="--i:4"><span class="mono">04</span> Skills</a>
-      <a href="/rammartinez/contact/" data-route="contact" style="--i:5"><span class="mono">05</span> Let's talk</a>
+      <a href="/rammartinez/" data-route="home" style="--i:0">Home</a>
+      <a href="/rammartinez/about/" data-route="get-to-know-me" style="--i:1">About</a>
+      <a href="/rammartinez/work/" data-route="work" style="--i:2">Work</a>
+      <a href="/rammartinez/ministry/" data-route="ministry" style="--i:3">Ministry</a>
+      <a href="/rammartinez/skills/" data-route="skills" style="--i:4">Skills</a>
+      <a href="/rammartinez/contact/" data-route="contact" style="--i:5">Let's talk</a>
     </nav>
     <p class="mobile-menu-foot mono">God first · Faithful in everything</p>
   </div>
@@ -105,12 +98,12 @@
         <p>Choose a page. You can always reopen this map with the Index button or the <strong>E</strong> key.</p>
       </div>
       <nav class="explore-list" aria-label="All pages">
-        <a class="explore-row" href="/rammartinez/" data-route="home"><span class="num">00</span><span><strong>Home</strong><small>Start with the big picture.</small></span></a>
-        <a class="explore-row" href="/rammartinez/about/" data-route="get-to-know-me"><span class="num">01</span><span><strong>Get to know me</strong><small>My story, family, and priorities.</small></span></a>
-        <a class="explore-row" href="/rammartinez/work/" data-route="work"><span class="num">02</span><span><strong>My work</strong><small>Projects, experiments, and ideas.</small></span></a>
-        <a class="explore-row" href="/rammartinez/ministry/" data-route="ministry"><span class="num">03</span><span><strong>Faith &amp; ministry</strong><small>How I serve and what grounds me.</small></span></a>
-        <a class="explore-row" href="/rammartinez/skills/" data-route="skills"><span class="num">04</span><span><strong>Skills &amp; talents</strong><small>What I bring and keep learning.</small></span></a>
-        <a class="explore-row" href="/rammartinez/contact/" data-route="contact"><span class="num">05</span><span><strong>Let's talk</strong><small>Connect and explore an idea together.</small></span></a>
+        <a class="explore-row" href="/rammartinez/" data-route="home"><span><strong>Home</strong><small>Start with the big picture.</small></span></a>
+        <a class="explore-row" href="/rammartinez/about/" data-route="get-to-know-me"><span><strong>Get to know me</strong><small>My story, family, and priorities.</small></span></a>
+        <a class="explore-row" href="/rammartinez/work/" data-route="work"><span><strong>My work</strong><small>Projects, experiments, and ideas.</small></span></a>
+        <a class="explore-row" href="/rammartinez/ministry/" data-route="ministry"><span><strong>Faith &amp; ministry</strong><small>How I serve and what grounds me.</small></span></a>
+        <a class="explore-row" href="/rammartinez/skills/" data-route="skills"><span><strong>Skills &amp; talents</strong><small>What I bring and keep learning.</small></span></a>
+        <a class="explore-row" href="/rammartinez/contact/" data-route="contact"><span><strong>Let's talk</strong><small>Connect and explore an idea together.</small></span></a>
       </nav>
       <p class="explore-foot">God first · Faithful in everything</p>
     </div>
@@ -122,7 +115,6 @@
     <!-- ============================ HOME ============================ -->
     <section class="page home-page" data-page="home" aria-labelledby="home-title" hidden>
       <div class="hero">
-        <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
         <div class="container hero-grid">
           <div class="hero-copy">
             <div class="hero-badge"><span class="dot" aria-hidden="true"></span> A life in progress</div>
@@ -140,37 +132,17 @@
             <p class="hero-note hero-fade d4"><i aria-hidden="true"></i> I've learned how to learn. Still building. Always becoming.</p>
           </div>
 
-          <div class="hero-art" id="hero-art" role="img" aria-label="An abstract portrait of faith, family, and building with purpose">
+          <div class="hero-art" id="hero-art">
             <div class="hero-stage" id="hero-stage">
-              <div class="art-grid" aria-hidden="true"></div>
-              <div class="glow" aria-hidden="true"></div>
-              <div class="orbit" aria-hidden="true"><i></i><i></i></div>
               <div class="glass-card">
                 <div class="card-top">
-                  <span class="mono muted" style="font-size:8px">Field notes / 001</span>
+                  <span class="mono">What guides me</span>
                   <span class="card-mark" aria-hidden="true">R</span>
                 </div>
                 <h2>God <em>first.</em><br>Everything in its place.</h2>
                 <p>My goal is to be an excellent man of influence, becoming a champion in life.</p>
-                <div class="card-rule"></div>
-                <div class="card-foot"><span>A work in progress</span><span class="pips" aria-hidden="true"><span></span><span></span><span></span></span></div>
-              </div>
-              <svg class="ribbon-front" viewBox="0 0 620 320" aria-hidden="true">
-                <defs>
-                  <linearGradient id="orb-fg" x1="10" y1="300" x2="610" y2="60" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#7B5CFF"/><stop offset=".5" stop-color="#AC81FB"/><stop offset="1" stop-color="#FF7EB3"/>
-                  </linearGradient>
-                </defs>
-                <path d="M6 196 C 150 292, 470 292, 614 172" fill="none" stroke="url(#orb-fg)" stroke-width="12" opacity=".10" stroke-linecap="round"/>
-                <path d="M6 196 C 150 292, 470 292, 614 172" fill="none" stroke="url(#orb-fg)" stroke-width="2.4" stroke-linecap="round"/>
-              </svg>
-              <div class="float-chip chip-a">
-                <span class="mono">The foundation</span>
-                <strong><span class="cross" aria-hidden="true"></span>Faith that shapes the work</strong>
-              </div>
-              <div class="float-chip chip-b">
-                <span class="mono">The current curiosity</span>
-                <strong>Turning ideas into experiences</strong>
+                <div class="card-rule" aria-hidden="true"></div>
+                <div class="card-foot"><span>A work in progress</span></div>
               </div>
             </div>
           </div>
@@ -198,32 +170,32 @@
           </div>
 
           <div class="paths">
-            <a class="path-card" href="/rammartinez/about/" data-reveal data-spotlight style="--i:0">
-              <span class="path-top"><span class="path-num">01 / The person</span></span>
+            <a class="path-card" href="/rammartinez/about/" data-reveal style="--i:0">
+              <span class="path-top"><span class="path-num">The person</span></span>
               <h3>Life beyond a résumé.</h3>
               <p>Meet the husband, father, friend, and learner behind the work.</p>
               <span class="path-meta">Get to know me</span>
             </a>
-            <a class="path-card" href="/rammartinez/ministry/" data-reveal data-spotlight style="--i:1">
-              <span class="path-top"><span class="path-num">02 / The purpose</span></span>
+            <a class="path-card" href="/rammartinez/ministry/" data-reveal style="--i:1">
+              <span class="path-top"><span class="path-num">The purpose</span></span>
               <h3>Faith that becomes service.</h3>
               <p>My church life, serving roles, and the young men I disciple.</p>
               <span class="path-meta">Faith &amp; ministry</span>
             </a>
-            <a class="path-card" href="/rammartinez/work/" data-reveal data-spotlight style="--i:2">
-              <span class="path-top"><span class="path-num">03 / The projects</span></span>
+            <a class="path-card" href="/rammartinez/work/" data-reveal style="--i:2">
+              <span class="path-top"><span class="path-num">The projects</span></span>
               <h3>Ideas made tangible.</h3>
               <p>Websites, systems, operations, and digital experiments.</p>
               <span class="path-meta">My work</span>
             </a>
-            <a class="path-card" href="/rammartinez/skills/" data-reveal data-spotlight style="--i:3">
-              <span class="path-top"><span class="path-num">04 / What I bring</span></span>
+            <a class="path-card" href="/rammartinez/skills/" data-reveal style="--i:3">
+              <span class="path-top"><span class="path-num">What I bring</span></span>
               <h3>Skills &amp; talents.</h3>
               <p>My strengths, creative abilities, and love of learning.</p>
               <span class="path-meta">Skills</span>
             </a>
-            <a class="path-card" href="/rammartinez/contact/" data-reveal data-spotlight style="--i:4">
-              <span class="path-top"><span class="path-num">05 / The next chapter</span></span>
+            <a class="path-card" href="/rammartinez/contact/" data-reveal style="--i:4">
+              <span class="path-top"><span class="path-num">The next chapter</span></span>
               <h3>Let's talk.</h3>
               <p>Start a conversation about an idea, project, or collaboration.</p>
               <span class="path-meta">Contact</span>
@@ -263,9 +235,9 @@
           </div>
 
           <div class="feature-list">
-  <a class="feature-row" href="/rammartinez/work/#case-chess"><span class="fi">01</span><h3>Chess United</h3><span class="fc">Community · Event registration</span></a>
-  <a class="feature-row" href="/rammartinez/work/#case-serve"><span class="fi">02</span><h3>Champions Serve</h3><span class="fc">Ministry · Web and Android TV</span></a>
-  <a class="feature-row" href="/rammartinez/work/#case-denta"><span class="fi">03</span><h3>Denta Cure Dental Clinic</h3><span class="fc">Local business · Clinic website</span></a>
+  <a class="feature-row" href="/rammartinez/work/#case-chess"><h3>Chess United</h3><span class="fc">Community · Event registration</span></a>
+  <a class="feature-row" href="/rammartinez/work/#case-serve"><h3>Champions Serve</h3><span class="fc">Ministry · Web and Android TV</span></a>
+  <a class="feature-row" href="/rammartinez/work/#case-denta"><h3>Denta Cure Dental Clinic</h3><span class="fc">Local business · Clinic website</span></a>
 </div>
         </div>
       </section>
@@ -275,7 +247,7 @@
     <section class="page" data-page="get-to-know-me" aria-labelledby="about-title" hidden>
       <div class="container">
         <div class="page-head">
-          <p class="eyebrow" data-reveal>01 / The person behind the screen</p>
+          <p class="eyebrow" data-reveal>The person behind the screen</p>
           <h1 id="about-title" tabindex="-1" data-reveal style="--i:1">Get to know <em class="accent">me.</em></h1>
           <p data-reveal style="--i:2">Not just what I do, but who I am becoming: a man who puts God first, loves his family faithfully, serves through ministry, and approaches work as a responsibility and an opportunity to make a difference.</p>
         </div>
@@ -307,24 +279,24 @@
           <div class="priority-side" data-reveal style="--i:1">
             <p class="eyebrow">My order of priorities</p>
             <div class="priority-grid">
-              <div class="priority"><span class="num">01</span><div><h3>God</h3><p>First in my life, above everything else.</p></div></div>
-              <div class="priority"><span class="num">02</span><div><h3>Family</h3><p>My responsibility to love and lead faithfully at home.</p></div></div>
-              <div class="priority"><span class="num">03</span><div><h3>Ministry</h3><p>Serving, discipling, and sharing the Gospel.</p></div></div>
-              <div class="priority"><span class="num">04</span><div><h3>Work</h3><p>A place to contribute, build, and provide — in its proper place.</p></div></div>
+              <div class="priority"><div><h3>God</h3><p>First in my life, above everything else.</p></div></div>
+              <div class="priority"><div><h3>Family</h3><p>My responsibility to love and lead faithfully at home.</p></div></div>
+              <div class="priority"><div><h3>Ministry</h3><p>Serving, discipling, and sharing the Gospel.</p></div></div>
+              <div class="priority"><div><h3>Work</h3><p>A place to contribute, build, and provide — in its proper place.</p></div></div>
             </div>
           </div>
         </section>
 
         <div class="story-grid">
           <article class="story" data-reveal>
-            <span class="mono">01 / My faith</span>
+            <span class="mono">My faith</span>
             <h3>God comes first. Always.</h3>
             <p>My relationship with God is not one part of life competing with the others. He is first. My faith shapes what I value, how I think about leadership, and the kind of husband, father, and servant I want to become. I want it to show up in ordinary things: how I speak, how I treat people, how I work, and what I do when nobody is watching.</p>
             <p>I want my life to point back to Jesus, not just my words. Everything else in my life needs to find its proper place under that first commitment.</p>
           </article>
 
           <article class="story" data-reveal style="--i:1">
-            <span class="mono">02 / My family</span>
+            <span class="mono">My family</span>
             <h3>Loving my family faithfully.</h3>
             <p>I'm a husband and a father to a daughter. After God, my family is my next priority. My wife and daughter matter deeply to me, and I want to keep growing in responsibility, love, patience, presence, and sacrifice. Marriage and fatherhood are not side notes to my story; they are part of the man I'm called to become.</p>
             <p>I want the future I build to honor God and care well for the family entrusted to me.</p>
@@ -336,7 +308,7 @@
           </article>
 
           <article class="story" data-reveal>
-            <span class="mono">03 / My ministry</span>
+            <span class="mono">My ministry</span>
             <h3>I serve where worship, media, and discipleship meet.</h3>
             <p>At Champions' Community, I primarily serve on the worship team and in media. I love being part of the preparation, music, and teamwork that help create space for people to worship and encounter God. Behind the music and technical details, the heart is service: helping point attention toward Jesus.</p>
             <p>I also lead a cell group of seven young men and serve as a missionary. I see these roles as a call to walk with people, share the Gospel, help others grow in faith, and live out what I believe. Leadership isn't simply telling people what to do; it's being present, setting an example, and growing together as we follow Jesus.</p>
@@ -344,7 +316,7 @@
           </article>
 
           <article class="story" data-reveal style="--i:1">
-            <span class="mono">04 / My work</span>
+            <span class="mono">My work</span>
             <h3>People, processes, and possibilities.</h3>
             <p>My experience includes virtual assistance, customer service, e-commerce order support, property-management operations, administrative coordination, vendor communication, and working with CRMs and business tools.</p>
             <p>I like work where I can connect the dots, keep things organized, communicate clearly, and help others focus on what matters. Lately, that curiosity has expanded into website building, user experience, automation, and practical AI applications.</p>
@@ -352,28 +324,28 @@
           </article>
 
           <article class="story wide" data-reveal>
-            <span class="mono">05 / What I enjoy</span>
+            <span class="mono">What I enjoy</span>
             <h3>Curiosity is one of my favorite hobbies.</h3>
             <p>Recently, I've been having a lot of fun building websites: thinking through the experience, shaping the design, writing the code, testing the buttons, finding bugs, and improving the details until the whole thing feels right. I enjoy experimenting with digital ideas and learning how technology can solve a real problem.</p>
             <p>Outside of that, I enjoy exploring technology and networking, learning about business and AI, competitive gaming, serving through worship and media, and playing bass. I like projects that let me mix creativity with logic, whether I'm testing a new idea in a browser or figuring out why a system isn't working as it should.</p>
           </article>
 
           <article class="story wide" data-reveal>
-            <span class="mono">06 / My talents</span>
+            <span class="mono">My talents</span>
             <h3>Different strengths, brought together.</h3>
             <div class="talent-grid">
-              <div class="talent"><span class="mono">A / People</span><h4>Hosting &amp; speaking</h4><p>I enjoy welcoming people, holding a room's attention, explaining things, and helping a message connect.</p></div>
-              <div class="talent"><span class="mono">B / Service</span><h4>Leadership &amp; discipleship</h4><p>I care about building trust, creating belonging, and helping people take their next step.</p></div>
-              <div class="talent"><span class="mono">C / Systems</span><h4>Practical problem-solving</h4><p>I like tracing a problem, understanding how the pieces work, and making a process clearer.</p></div>
-              <div class="talent"><span class="mono">D / Creative</span><h4>Website building</h4><p>I enjoy bringing design, motion, interactions, and function together into a digital experience.</p></div>
-              <div class="talent"><span class="mono">E / Music</span><h4>Bass, worship &amp; media</h4><p>Music and behind-the-scenes creative service are ways I can contribute beyond words.</p></div>
-              <div class="talent featured"><span class="mono">F / My core talent</span><h4>I've learned how to learn.</h4><p>I believe one of my strongest talents is learning itself: approaching unfamiliar things, asking questions, breaking them into parts, testing ideas, finding patterns, and continuing until I can use what I've learned to solve a problem or build something real.</p></div>
+              <div class="talent"><span class="mono">People</span><h4>Hosting &amp; speaking</h4><p>I enjoy welcoming people, holding a room's attention, explaining things, and helping a message connect.</p></div>
+              <div class="talent"><span class="mono">Service</span><h4>Leadership &amp; discipleship</h4><p>I care about building trust, creating belonging, and helping people take their next step.</p></div>
+              <div class="talent"><span class="mono">Systems</span><h4>Practical problem-solving</h4><p>I like tracing a problem, understanding how the pieces work, and making a process clearer.</p></div>
+              <div class="talent"><span class="mono">Creative</span><h4>Website building</h4><p>I enjoy bringing design, motion, interactions, and function together into a digital experience.</p></div>
+              <div class="talent"><span class="mono">Music</span><h4>Bass, worship &amp; media</h4><p>Music and behind-the-scenes creative service are ways I can contribute beyond words.</p></div>
+              <div class="talent featured"><span class="mono">My core talent</span><h4>I've learned how to learn.</h4><p>I believe one of my strongest talents is learning itself: approaching unfamiliar things, asking questions, breaking them into parts, testing ideas, finding patterns, and continuing until I can use what I've learned to solve a problem or build something real.</p></div>
             </div>
           </article>
         </div>
 
         <a class="next" href="/rammartinez/work/">
-          <div><span class="label">Next page / 02</span><strong>See what I'm building.</strong></div>
+          <div><span class="label">Next</span><strong>See what I'm building.</strong></div>
 
         </a>
       </div>
@@ -383,7 +355,7 @@
     <section class="page" data-page="work" aria-labelledby="work-title" hidden>
       <div class="container">
         <div class="page-head">
-          <p class="eyebrow" data-reveal>02 / Things I'm building</p>
+          <p class="eyebrow" data-reveal>Things I'm building</p>
           <h1 id="work-title" tabindex="-1" data-reveal style="--i:1">Ideas taking <em class="accent">shape.</em></h1>
           <p data-reveal style="--i:2">Websites and tools I've built, with the problem, my role, and what changed. My latest experiments and work in progress appear alongside live projects.</p>
         </div>
@@ -420,113 +392,113 @@
         </div>
 
         <div class="work-grid" id="work-grid">
-          <article class="work-card is-plain" data-cat="web ops" data-reveal data-spotlight style="--i:0">
-            <div class="work-top"><span class="mono">01 / Clinic · Booking system</span><span class="work-mark">DB</span></div>
+          <article class="work-card is-plain" data-cat="web ops" data-reveal style="--i:0">
+            <div class="work-top"><span class="mono">Clinic · Booking system</span><span class="work-mark">DB</span></div>
             <h2>Multi-branch dental booking</h2>
             <p>A working appointment-system demo for dental practices with branch and dentist selection, a calendar-based staff schedule, and pending versus confirmed booking states. SMS reminders are planned; real bookings and messaging are not enabled.</p>
             <div class="work-foot"><span class="status">Working demo · In development</span></div>
           </article>
 
-          <article class="work-card is-plain" data-cat="tech ops" data-reveal data-spotlight style="--i:1">
-            <div class="work-top"><span class="mono">02 / Automation · AI workflow</span><span class="work-mark">AI</span></div>
+          <article class="work-card is-plain" data-cat="tech ops" data-reveal style="--i:1">
+            <div class="work-top"><span class="mono">Automation · AI workflow</span><span class="work-mark">AI</span></div>
             <h2>Devotional checklist automation</h2>
             <p>A reusable AI skill that checks devotional submissions against a schedule, organizes checklist results and produces a handoff report. Packaged with setup instructions and a fictional practice exercise so different groups can configure their own workflow.</p>
             <div class="work-foot"><span class="status">Packaged skill · Portable workflow</span></div>
           </article>
 
-          <article class="work-card is-plain" data-cat="ops tech" data-reveal data-spotlight style="--i:2">
-            <div class="work-top"><span class="mono">03 / Facilities · Operations</span><span class="work-mark">RT</span></div>
+          <article class="work-card is-plain" data-cat="ops tech" data-reveal style="--i:2">
+            <div class="work-top"><span class="mono">Facilities · Operations</span><span class="work-mark">RT</span></div>
             <h2>Equipment and repair tracking</h2>
             <p>A structured maintenance tracker that organizes equipment faults, progress, costs and next steps in a manager-friendly spreadsheet. Designed to make unresolved repairs easier to prioritize and follow up.</p>
             <div class="work-foot"><span class="status">Completed internal workflow</span></div>
           </article>
 
-          <article class="work-card is-plain" data-cat="tech ops" data-reveal data-spotlight style="--i:3">
-            <div class="work-top"><span class="mono">04 / Server · Technical support</span><span class="work-mark">IA</span></div>
+          <article class="work-card is-plain" data-cat="tech ops" data-reveal style="--i:3">
+            <div class="work-top"><span class="mono">Server · Technical support</span><span class="work-mark">IA</span></div>
             <h2>Image attendance deployment</h2>
             <p>Supporting the deployment and testing of a collaborative group-photo attendance project. My role includes preparing server installation and backups, testing an isolated local copy, and reviewing the moderator workflow before rollout.</p>
             <div class="work-foot"><span class="status">Deployment support · Testing</span></div>
           </article>
 
-          <a class="work-card" href="https://seven-perfume.pages.dev" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal data-spotlight style="--i:4">
-            <div class="work-top"><span class="mono">05 / E-commerce · Web</span><span class="work-mark">7</span></div>
+          <a class="work-card" href="https://seven-perfume.pages.dev" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal style="--i:4">
+            <div class="work-top"><span class="mono">E-commerce · Web</span><span class="work-mark">7</span></div>
             <h2>Seven Perfume</h2>
             <p>A custom storefront for a fragrance brand, focused on a clean product experience, mobile-friendly shopping, product sizes, shipping choices, and a distinctive black-and-white visual identity.</p>
             <div class="work-foot"><span class="status">Live storefront</span></div>
           </a>
 
-          <article class="work-card is-plain" data-cat="ops web" data-reveal data-spotlight style="--i:5">
-            <div class="work-top"><span class="mono">06 / Church operations</span><span class="work-mark">SO</span></div>
+          <article class="work-card is-plain" data-cat="ops web" data-reveal style="--i:5">
+            <div class="work-top"><span class="mono">Church operations</span><span class="work-mark">SO</span></div>
             <h2>Steward — Church Operations Organizer</h2>
             <p>A digital workspace for pastors and ministry leaders to organize responsibilities, coordinate teams, and keep church operations easier to follow, with a calm, readable interface built around real ministry needs.</p>
             <div class="work-foot"><span class="status">Private project</span></div>
           </article>
 
-          <a class="work-card" href="/rammartinez/work/#case-chess" data-cat="web" data-reveal data-spotlight style="--i:6">
-            <div class="work-top"><span class="mono">07 / Community · Web</span><span class="work-mark">CU</span></div>
+          <a class="work-card" href="/rammartinez/work/#case-chess" data-cat="web" data-reveal style="--i:6">
+            <div class="work-top"><span class="mono">Community · Web</span><span class="work-mark">CU</span></div>
             <h2>Chess United</h2>
             <p>I maintain the website for Chess United Global, including tournament registration, organizer check-in, the Chess Mastery book page, event campaigns, community galleries, and a more streamlined navigation experience.</p>
             <div class="work-foot"><span class="status">Live website</span></div>
           </a>
 
-          <a class="work-card" href="/rammartinez/work/#case-serve" data-cat="ops web" data-reveal data-spotlight style="--i:7">
-            <div class="work-top"><span class="mono">08 / Church operations · Web app</span><span class="work-mark">CS</span></div>
+          <a class="work-card" href="/rammartinez/work/#case-serve" data-cat="ops web" data-reveal style="--i:7">
+            <div class="work-top"><span class="mono">Church operations · Web app</span><span class="work-mark">CS</span></div>
             <h2>Champions Serve</h2>
             <p>A volunteer signup tool for Champions' Community. People can browse teams and roles and sign up on the web or through a companion Android TV kiosk. Both versions send signups to the same system so coordinators can track them in one place.</p>
             <div class="work-foot"><span class="status">Live web app · Android TV kiosk</span></div>
           </a>
 
-          <a class="work-card" href="/rammartinez/work/#case-denta" data-cat="web" data-reveal data-spotlight style="--i:8">
-            <div class="work-top"><span class="mono">09 / Clinic · Web</span><span class="work-mark">DC</span></div>
+          <a class="work-card" href="/rammartinez/work/#case-denta" data-cat="web" data-reveal style="--i:8">
+            <div class="work-top"><span class="mono">Clinic · Web</span><span class="work-mark">DC</span></div>
             <h2>Denta Cure Dental Clinic</h2>
             <p>The website for Denta Cure Dental Clinic in San Fernando City, La Union: services, clinic information, and appointment intent presented in a way that feels clean and trustworthy for patients.</p>
             <div class="work-foot"><span class="status">Live website</span></div>
           </a>
 
-          <a class="work-card" href="https://unas-petshop.pages.dev" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal data-spotlight style="--i:9">
-            <div class="work-top"><span class="mono">10 / Retail · Web</span><span class="work-mark">UP</span></div>
+          <a class="work-card" href="https://unas-petshop.pages.dev" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal style="--i:9">
+            <div class="work-top"><span class="mono">Retail · Web</span><span class="work-mark">UP</span></div>
             <h2>Una's Petshop</h2>
             <p>A warm, product-forward website for a pet shop in San Fernando, La Union, built to make the shop easier to find and its goods easier to browse on a phone.</p>
             <div class="work-foot"><span class="status">Live website</span></div>
           </a>
 
-          <a class="work-card" href="https://kelstine-book-of-blessings.ram-a15.workers.dev" target="_blank" rel="noopener noreferrer" data-cat="web tech" data-reveal data-spotlight style="--i:10">
-            <div class="work-top"><span class="mono">11 / Keepsake · Web app</span><span class="work-mark">BB</span></div>
+          <a class="work-card" href="https://kelstine-book-of-blessings.ram-a15.workers.dev" target="_blank" rel="noopener noreferrer" data-cat="web tech" data-reveal style="--i:10">
+            <div class="work-top"><span class="mono">Keepsake · Web app</span><span class="work-mark">BB</span></div>
             <h2>The Book of Blessings</h2>
             <p>A shared keepsake book where people can write and read blessings, backed by a database and its own AI helper worker — the first of my sites with a real backend behind it.</p>
             <div class="work-foot"><span class="status">Live web app</span></div>
           </a>
 
-          <a class="work-card" href="https://adventures-of-pebbles.ram-a15.workers.dev" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal data-spotlight style="--i:11">
-            <div class="work-top"><span class="mono">12 / Writing · Web</span><span class="work-mark">AP</span></div>
+          <a class="work-card" href="https://adventures-of-pebbles.ram-a15.workers.dev" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal style="--i:11">
+            <div class="work-top"><span class="mono">Writing · Web</span><span class="work-mark">AP</span></div>
             <h2>Adventures of Pebbles</h2>
             <p>A quiet online journal for poetry, stories, and reflections, built as a fast static site with a soft reading experience made for long visits rather than scrolling.</p>
             <div class="work-foot"><span class="status">Live website</span></div>
           </a>
 
-          <a class="work-card" href="https://rammyjo.github.io/Chord-Formatter/" target="_blank" rel="noopener noreferrer" data-cat="music web" data-reveal data-spotlight style="--i:12">
-            <div class="work-top"><span class="mono">13 / Music utility</span><span class="work-mark">CF</span></div>
+          <a class="work-card" href="https://rammyjo.github.io/Chord-Formatter/" target="_blank" rel="noopener noreferrer" data-cat="music web" data-reveal style="--i:12">
+            <div class="work-top"><span class="mono">Music utility</span><span class="work-mark">CF</span></div>
             <h2>Chord Formatter</h2>
             <p>A small browser-based tool I built for my worship team: format chord sheets quickly and cleanly, getting one focused task done without unnecessary complexity.</p>
             <div class="work-foot"><span class="status">Live tool</span></div>
           </a>
 
-          <article class="work-card is-plain" data-cat="tech" data-reveal data-spotlight style="--i:13">
-            <div class="work-top"><span class="mono">14 / Personal productivity</span><span class="work-mark">FTF</span></div>
+          <article class="work-card is-plain" data-cat="tech" data-reveal style="--i:13">
+            <div class="work-top"><span class="mono">Personal productivity</span><span class="work-mark">FTF</span></div>
             <h2>First Things First</h2>
             <p>A devotional-focused app that helps users put time with God first by scheduling devotional sessions and blocking selected distracting apps until the session is completed. The Android app is being developed alongside a separate browser-extension version.</p>
             <div class="work-foot"><span class="status">In development</span></div>
           </article>
 
-          <article class="work-card is-plain" data-cat="tech ops" data-reveal data-spotlight style="--i:14">
-            <div class="work-top"><span class="mono">15 / Networking · IT</span><span class="work-mark">IT</span></div>
+          <article class="work-card is-plain" data-cat="tech ops" data-reveal style="--i:14">
+            <div class="work-top"><span class="mono">Networking · IT</span><span class="work-mark">IT</span></div>
             <h2>Church Network Improvements</h2>
             <p>Hands-on network troubleshooting and configuration work involving pfSense, dual-WAN failover and load balancing, traffic limits, and monitoring, with a focus on improving reliability while keeping the existing school network usable.</p>
             <div class="work-foot"><span class="status">Ongoing technical work</span></div>
           </article>
 
-          <a class="work-card" href="https://rammyjo.github.io/rammartinez/" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal data-spotlight style="--i:15">
-            <div class="work-top"><span class="mono">16 / Web · Personal</span><span class="work-mark">RM</span></div>
+          <a class="work-card" href="https://rammyjo.github.io/rammartinez/" target="_blank" rel="noopener noreferrer" data-cat="web" data-reveal style="--i:15">
+            <div class="work-top"><span class="mono">Web · Personal</span><span class="work-mark">RM</span></div>
             <h2>Ram Martinez — Built with Purpose</h2>
             <p>This portfolio itself: a page-based introduction to my faith, family, ministry, skills, and projects, designed to feel personal rather than like a generic résumé.</p>
             <div class="work-foot"><span class="status">Personal website</span></div>
@@ -550,7 +522,7 @@
         </section>
 
         <a class="next" href="/rammartinez/ministry/">
-          <div><span class="label">Next page / 03</span><strong>Faith &amp; ministry.</strong></div>
+          <div><span class="label">Next</span><strong>Faith &amp; ministry.</strong></div>
 
         </a>
       </div>
@@ -560,7 +532,7 @@
     <section class="page" data-page="ministry" aria-labelledby="ministry-title" hidden>
       <div class="container">
         <div class="page-head">
-          <p class="eyebrow" data-reveal>03 / What grounds me</p>
+          <p class="eyebrow" data-reveal>What grounds me</p>
           <h1 id="ministry-title" tabindex="-1" data-reveal style="--i:1">Faith expressed <em class="accent">through service.</em></h1>
           <p data-reveal style="--i:2">My faith isn't separate from the rest of my life. It's the foundation I want shaping my relationships, my leadership, and the way I show up for people.</p>
         </div>
@@ -577,10 +549,10 @@
           </article>
 
           <div class="ministry-list">
-            <article class="ministry-item" data-reveal style="--i:1"><span class="mono">01 / Worship</span><h3>Worship team &amp; music</h3><p>Serving through music, preparation, and a heart to help the church worship God.</p></article>
-            <article class="ministry-item" data-reveal style="--i:2"><span class="mono">02 / Create</span><h3>Media team</h3><p>Using creative and technical skills to support worship services and the church's message.</p></article>
-            <article class="ministry-item" data-reveal style="--i:3"><span class="mono">03 / Disciple</span><h3>Cell group leader</h3><p>Walking with seven young men, building relationships, and encouraging growth as followers of Jesus.</p></article>
-            <article class="ministry-item" data-reveal style="--i:4"><span class="mono">04 / Mission</span><h3>Missionary service</h3><p>Sharing the Gospel, serving people, and seeking opportunities to point others toward Jesus.</p></article>
+            <article class="ministry-item" data-reveal style="--i:1"><span class="mono">Worship</span><h3>Worship team &amp; music</h3><p>Serving through music, preparation, and a heart to help the church worship God.</p></article>
+            <article class="ministry-item" data-reveal style="--i:2"><span class="mono">Create</span><h3>Media team</h3><p>Using creative and technical skills to support worship services and the church's message.</p></article>
+            <article class="ministry-item" data-reveal style="--i:3"><span class="mono">Disciple</span><h3>Cell group leader</h3><p>Walking with seven young men, building relationships, and encouraging growth as followers of Jesus.</p></article>
+            <article class="ministry-item" data-reveal style="--i:4"><span class="mono">Mission</span><h3>Missionary service</h3><p>Sharing the Gospel, serving people, and seeking opportunities to point others toward Jesus.</p></article>
           </div>
 
           <div class="scripture" data-reveal>
@@ -590,7 +562,7 @@
         </div>
 
         <a class="next" href="/rammartinez/skills/">
-          <div><span class="label">Next page / 04</span><strong>The skills I bring.</strong></div>
+          <div><span class="label">Next</span><strong>The skills I bring.</strong></div>
 
         </a>
       </div>
@@ -600,22 +572,22 @@
     <section class="page" data-page="skills" aria-labelledby="skills-title" hidden>
       <div class="container">
         <div class="page-head">
-          <p class="eyebrow" data-reveal>04 / What I bring</p>
+          <p class="eyebrow" data-reveal>What I bring</p>
           <h1 id="skills-title" tabindex="-1" data-reveal style="--i:1">Different skills.<br><em class="accent">One direction.</em></h1>
           <p data-reveal style="--i:2">I like work that combines communication, practical problem-solving, technology, and a chance to make something better than I found it. I'm still growing, and I enjoy that part too.</p>
         </div>
 
         <div class="skill-grid">
-          <article class="skill" data-reveal data-spotlight style="--i:0"><span class="skill-num">01</span><h2>Communication &amp; people</h2><p>Public speaking, written communication, coordination, clear explanations, and working with different kinds of people.</p><div class="skill-tags"><span>Speaking</span><span>Collaboration</span><span>Coordination</span></div><a class="proof-link" href="/rammartinez/work/#case-chess">Tournament registration and check-in →</a></article>
-          <article class="skill" data-reveal data-spotlight style="--i:1"><span class="skill-num">02</span><h2>Operations &amp; admin</h2><p>Helping manage details, follow-ups, schedules, records, vendor communication, and day-to-day administrative workflows.</p><div class="skill-tags"><span>Executive support</span><span>Admin</span><span>Customer service</span></div><a class="proof-link" href="/rammartinez/work/#case-serve">Volunteer signup workflow →</a></article>
-          <article class="skill" data-reveal data-spotlight style="--i:2"><span class="skill-num">03</span><h2>Web experiences</h2><p>Building responsive pages, shaping visual direction, adding interactions, testing functionality, and iterating on user experience.</p><div class="skill-tags"><span>HTML/CSS</span><span>JavaScript</span><span>UI ideas</span></div><a class="proof-link" href="/rammartinez/work/#case-denta">Clinic website and booking →</a></article>
-          <article class="skill" data-reveal data-spotlight style="--i:3"><span class="skill-num">04</span><h2>Systems &amp; troubleshooting</h2><p>Looking at how components connect, finding the likely source of a problem, and turning messy steps into a clearer process.</p><div class="skill-tags"><span>Workflow thinking</span><span>Tech</span><span>Problem-solving</span></div><a class="proof-link" href="/rammartinez/work/#case-serve">TV kiosk and shared signup records →</a></article>
-          <article class="skill" data-reveal data-spotlight style="--i:4"><span class="skill-num">05</span><h2>Creative service</h2><p>Using music, bass, multimedia, and creative thinking to support a team, an event, or a meaningful message.</p><div class="skill-tags"><span>Bass guitar</span><span>Worship</span><span>Media</span></div><a class="proof-link" href="https://rammyjo.github.io/Chord-Formatter/">Chord Formatter →</a></article>
-          <article class="skill" data-reveal data-spotlight style="--i:5"><span class="skill-num">06</span><h2>Learning &amp; initiative</h2><p>Exploring unfamiliar tools, experimenting hands-on, asking how something works, and improving through practice.</p><div class="skill-tags"><span>AI exploration</span><span>Digital tools</span><span>Self-learning</span></div><a class="proof-link" href="/rammartinez/work/#case-serve">Native Android TV kiosk →</a></article>
+          <article class="skill" data-reveal style="--i:0"><h2>Communication &amp; people</h2><p>Public speaking, written communication, coordination, clear explanations, and working with different kinds of people.</p><div class="skill-tags"><span>Speaking</span><span>Collaboration</span><span>Coordination</span></div><a class="proof-link" href="/rammartinez/work/#case-chess">Tournament registration and check-in →</a></article>
+          <article class="skill" data-reveal style="--i:1"><h2>Operations &amp; admin</h2><p>Helping manage details, follow-ups, schedules, records, vendor communication, and day-to-day administrative workflows.</p><div class="skill-tags"><span>Executive support</span><span>Admin</span><span>Customer service</span></div><a class="proof-link" href="/rammartinez/work/#case-serve">Volunteer signup workflow →</a></article>
+          <article class="skill" data-reveal style="--i:2"><h2>Web experiences</h2><p>Building responsive pages, shaping visual direction, adding interactions, testing functionality, and iterating on user experience.</p><div class="skill-tags"><span>HTML/CSS</span><span>JavaScript</span><span>UI ideas</span></div><a class="proof-link" href="/rammartinez/work/#case-denta">Clinic website and booking →</a></article>
+          <article class="skill" data-reveal style="--i:3"><h2>Systems &amp; troubleshooting</h2><p>Looking at how components connect, finding the likely source of a problem, and turning messy steps into a clearer process.</p><div class="skill-tags"><span>Workflow thinking</span><span>Tech</span><span>Problem-solving</span></div><a class="proof-link" href="/rammartinez/work/#case-serve">TV kiosk and shared signup records →</a></article>
+          <article class="skill" data-reveal style="--i:4"><h2>Creative service</h2><p>Using music, bass, multimedia, and creative thinking to support a team, an event, or a meaningful message.</p><div class="skill-tags"><span>Bass guitar</span><span>Worship</span><span>Media</span></div><a class="proof-link" href="https://rammyjo.github.io/Chord-Formatter/">Chord Formatter →</a></article>
+          <article class="skill" data-reveal style="--i:5"><h2>Learning &amp; initiative</h2><p>Exploring unfamiliar tools, experimenting hands-on, asking how something works, and improving through practice.</p><div class="skill-tags"><span>AI exploration</span><span>Digital tools</span><span>Self-learning</span></div><a class="proof-link" href="/rammartinez/work/#case-serve">Native Android TV kiosk →</a></article>
         </div>
 
         <a class="next" href="/rammartinez/contact/">
-          <div><span class="label">Next page / 05</span><strong>Let's start a conversation.</strong></div>
+          <div><span class="label">Next</span><strong>Let's start a conversation.</strong></div>
 
         </a>
       </div>
@@ -625,7 +597,7 @@
     <section class="page" data-page="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="page-head">
-          <p class="eyebrow" data-reveal>05 / The next chapter</p>
+          <p class="eyebrow" data-reveal>The next chapter</p>
           <h1 id="contact-title" tabindex="-1" data-reveal style="--i:1">Let's make something <em class="accent">matter.</em></h1>
           <p data-reveal style="--i:2">Tell me what you’re building, who it’s for, and when you need it.</p>
         </div>
@@ -746,7 +718,7 @@
         closeMenu();
         closeExplore(false);
         if (route === 'home') playHero();
-        if (window.__heroSync) window.__heroSync();
+
         const anchor = route === 'work' && /^#case-(chess|serve|denta)$/.test(location.hash) && doc.getElementById(location.hash.slice(1));
         if (anchor) requestAnimationFrame(() => anchor.scrollIntoView({ behavior: 'instant', block: 'start' }));
         else window.scrollTo(0, 0);
@@ -982,15 +954,6 @@
       styleTag.textContent = '.work-card.is-hidden{display:none}';
       doc.head.appendChild(styleTag);
 
-      /* ---------------- cursor spotlight ---------------- */
-      $$('[data-spotlight]').forEach(card => {
-        card.addEventListener('pointermove', e => {
-          const r = card.getBoundingClientRect();
-          card.style.setProperty('--mx', `${e.clientX - r.left}px`);
-          card.style.setProperty('--my', `${e.clientY - r.top}px`);
-        });
-      });
-
       /* ---------------- magnetic buttons ---------------- */
       if (finePointer && !reduced) {
         $$('.magnetic').forEach(el => {
@@ -1003,146 +966,6 @@
           el.addEventListener('pointerleave', () => { el.style.transform = ''; });
         });
       }
-
-      /* ---------------- hero tilt + parallax ---------------- */
-      if (finePointer && !reduced) {
-        const stage = $('#hero-stage');
-        const art = $('#hero-art');
-        if (stage && art) {
-          let targetX = 0, targetY = 0, curX = 0, curY = 0, raf = 0;
-          const animate = () => {
-            curX += (targetX - curX) * 0.08;
-            curY += (targetY - curY) * 0.08;
-            stage.style.transform = `rotateX(${(-curY * 5).toFixed(2)}deg) rotateY(${(curX * 7).toFixed(2)}deg)`;
-            raf = (Math.abs(targetX - curX) > 0.001 || Math.abs(targetY - curY) > 0.001) ? requestAnimationFrame(animate) : 0;
-          };
-          art.addEventListener('pointermove', e => {
-            const r = art.getBoundingClientRect();
-            targetX = (e.clientX - r.left) / r.width - 0.5;
-            targetY = (e.clientY - r.top) / r.height - 0.5;
-            if (!raf) raf = requestAnimationFrame(animate);
-          });
-          art.addEventListener('pointerleave', () => {
-            targetX = 0; targetY = 0;
-            if (!raf) raf = requestAnimationFrame(animate);
-          });
-        }
-      }
-
-      if (!reduced) {
-        const art = $('#hero-art');
-        let ticking = false;
-        window.addEventListener('scroll', () => {
-          if (ticking || !art || current !== 'home') return;
-          ticking = true;
-          requestAnimationFrame(() => {
-            const y = window.scrollY;
-            if (y < window.innerHeight) art.style.transform = `translate3d(0, ${y * -0.07}px, 0)`;
-            ticking = false;
-          });
-        }, { passive: true });
-      }
-
-      /* ---------------- hero constellation ---------------- */
-      (() => {
-        const canvas = $('#hero-canvas');
-        if (!canvas || reduced || !finePointer) return;
-        const ctx = canvas.getContext('2d');
-        if (!ctx) return;
-        const hero = canvas.parentElement;
-        let w = 0, h = 0, dpr = 1, points = [], raf = 0, visible = true;
-        const mouse = { x: -9999, y: -9999 };
-        const palette = () => {
-          const cs = getComputedStyle(root);
-          return [
-            cs.getPropertyValue('--accent-2').trim() || '#FF7EB3',
-            cs.getPropertyValue('--accent').trim() || '#7B5CFF',
-            cs.getPropertyValue('--accent-3').trim() || '#AC81FB'
-          ];
-        };
-
-        function build() {
-          const rect = canvas.getBoundingClientRect();
-          dpr = Math.min(2, window.devicePixelRatio || 1);
-          w = Math.max(1, rect.width);
-          h = Math.max(1, rect.height);
-          canvas.width = Math.round(w * dpr);
-          canvas.height = Math.round(h * dpr);
-          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-          const count = Math.round(Math.min(58, Math.max(22, (w * h) / 30000)));
-          points = Array.from({ length: count }, (_, i) => ({
-            x: Math.random() * w,
-            y: Math.random() * h,
-            vx: (Math.random() - 0.5) * 0.24,
-            vy: (Math.random() - 0.5) * 0.24,
-            r: Math.random() * 1.5 + 0.7,
-            c: i % 3
-          }));
-        }
-
-        function frame() {
-          const pal = palette();
-          const line = pal[1];
-          ctx.clearRect(0, 0, w, h);
-          for (const p of points) {
-            p.x += p.vx;
-            p.y += p.vy;
-            if (p.x < 0 || p.x > w) p.vx *= -1;
-            if (p.y < 0 || p.y > h) p.vy *= -1;
-            const dxm = p.x - mouse.x, dym = p.y - mouse.y;
-            const dm = Math.hypot(dxm, dym);
-            if (dm < 150) {
-              p.x += (dxm / (dm || 1)) * 0.7;
-              p.y += (dym / (dm || 1)) * 0.7;
-            }
-          }
-          ctx.lineWidth = 1;
-          for (let i = 0; i < points.length; i++) {
-            for (let j = i + 1; j < points.length; j++) {
-              const a = points[i], b = points[j];
-              const d = Math.hypot(a.x - b.x, a.y - b.y);
-              if (d < 132) {
-                ctx.globalAlpha = (1 - d / 132) * 0.28;
-                ctx.strokeStyle = line;
-                ctx.beginPath();
-                ctx.moveTo(a.x, a.y);
-                ctx.lineTo(b.x, b.y);
-                ctx.stroke();
-              }
-            }
-          }
-          ctx.globalAlpha = 0.8;
-          for (const p of points) {
-            ctx.fillStyle = pal[p.c];
-            ctx.beginPath();
-            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-            ctx.fill();
-          }
-          ctx.globalAlpha = 1;
-          raf = visible ? requestAnimationFrame(frame) : 0;
-        }
-
-        function start() { if (!raf && visible) raf = requestAnimationFrame(frame); }
-        function stop() { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
-
-        document.addEventListener('pointermove', e => {
-          const r = canvas.getBoundingClientRect();
-          mouse.x = e.clientX - r.left;
-          mouse.y = e.clientY - r.top;
-        }, { passive: true });
-        hero.addEventListener('pointerleave', () => { mouse.x = -9999; mouse.y = -9999; });
-        doc.addEventListener('visibilitychange', () => {
-          visible = !doc.hidden && current === 'home';
-          visible ? start() : stop();
-        });
-        window.addEventListener('resize', () => { build(); }, { passive: true });
-        build();
-        start();
-        window.__heroSync = () => {
-          visible = !doc.hidden && current === 'home';
-          if (visible) { build(); start(); } else stop();
-        };
-      })();
 
       /* ---------------- init ---------------- */
       $('#year').textContent = new Date().getFullYear();
@@ -1162,7 +985,7 @@
       });
       updateProgress();
       if (initial === 'home') playHero();
-      else if (window.__heroSync) window.__heroSync();
+
       if (initial === 'work' && /^#case-(chess|serve|denta)$/.test(location.hash)) {
         const target = doc.getElementById(location.hash.slice(1));
         if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: 'instant', block: 'start' }));
