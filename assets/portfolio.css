@@ -685,3 +685,61 @@ html[data-theme="light"]{--pink-panel:#F8DCEB;--pink-text:#7B214F;--panel-shadow
 .ticker{background:var(--bg-soft)}
 @media(max-width:900px){.hero-art{min-height:280px}.feature-row{grid-template-columns:minmax(0,1fr);gap:10px}}
 @media(max-width:640px){.hero-art{min-height:260px}.hero-stage{padding:8px 16px 22px 0}.glass-card{padding:24px}.explore-row{grid-template-columns:1fr;gap:0}.feature-row{grid-template-columns:1fr;gap:10px}.skill h2{margin:0 0 10px}}
+
+/* Moving atmosphere, rebuilt in flat colors. No gradients or blurred color clouds. */
+:root{
+  --ambient-violet:#2E254F;
+  --ambient-pink:#3A2946;
+  --ambient-lilac:#282340;
+  --ambient-line:#544170;
+  --ambient-dot:#947ABD;
+}
+html[data-theme="light"]{
+  --ambient-violet:#E4DDF6;
+  --ambient-pink:#F2DDEB;
+  --ambient-lilac:#E9E4F6;
+  --ambient-line:#CCC1E9;
+  --ambient-dot:#B39BD9;
+}
+.atmosphere{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:layout paint}
+.blob,.atmosphere-ring{position:absolute;pointer-events:none;border-radius:50%;will-change:transform}
+.blob-a{width:clamp(360px,54vw,820px);aspect-ratio:1;top:-38%;right:-18%;background:var(--ambient-violet);animation:flat-drift-a 18s ease-in-out infinite alternate;animation-delay:-7s}
+.blob-b{width:clamp(290px,43vw,660px);aspect-ratio:1;bottom:-40%;left:-13%;background:var(--ambient-lilac);animation:flat-drift-b 23s ease-in-out infinite alternate;animation-delay:-13s}
+.blob-c{width:clamp(180px,24vw,380px);aspect-ratio:1;top:58%;right:-12%;background:var(--ambient-pink);animation:flat-drift-c 20s ease-in-out infinite alternate;animation-delay:-8s}
+.atmosphere-ring{border:1px solid var(--ambient-line);aspect-ratio:1}
+.ring-a{width:clamp(260px,46vw,700px);top:-25%;right:-10%;animation:flat-ring-a 21s ease-in-out infinite alternate;animation-delay:-10s}
+.ring-b{width:clamp(270px,35vw,560px);left:-15%;bottom:-24%;animation:flat-ring-b 25s ease-in-out infinite alternate;animation-delay:-16s}
+.atmosphere-sparks{position:absolute;inset:0;pointer-events:none}
+.atmosphere-sparks i{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--ambient-dot);animation:flat-spark 10s ease-in-out infinite alternate;will-change:transform}
+.atmosphere-sparks i:nth-child(1){left:8%;top:17%;animation-delay:-4s}
+.atmosphere-sparks i:nth-child(2){left:90%;top:24%;width:7px;height:7px;animation-delay:-8s;background:var(--bubblegum)}
+.atmosphere-sparks i:nth-child(3){left:4%;top:67%;animation-delay:-3s}
+.atmosphere-sparks i:nth-child(4){left:96%;top:74%;animation-delay:-7s}
+.atmosphere-sparks i:nth-child(5){left:62%;top:8%;animation-delay:-6s}
+.atmosphere-sparks i:nth-child(6){left:49%;top:92%;width:4px;height:4px;animation-delay:-2s}
+@keyframes flat-drift-a{from{transform:translate3d(0,0,0)}to{transform:translate3d(-13vw,17vh,0) scale(1.06)}}
+@keyframes flat-drift-b{from{transform:translate3d(-2vw,0,0)}to{transform:translate3d(14vw,-15vh,0) scale(1.08)}}
+@keyframes flat-drift-c{from{transform:translate3d(0,0,0)}to{transform:translate3d(-8vw,-23vh,0) scale(.91)}}
+@keyframes flat-ring-a{from{transform:translate3d(0,0,0)}to{transform:translate3d(-10vw,13vh,0) scale(1.04)}}
+@keyframes flat-ring-b{from{transform:translate3d(0,0,0)}to{transform:translate3d(9vw,-14vh,0)}}
+@keyframes flat-spark{from{transform:translate3d(0,-14px,0)}to{transform:translate3d(18px,20px,0)}}
+/* The original orbital movement behind the hero card, with crisp strokes. */
+.hero-orbit{position:absolute;z-index:0;top:50%;left:50%;width:min(93%,440px);aspect-ratio:1;border:1px solid var(--ambient-line);border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);animation:flat-orbit 19s linear infinite}
+.hero-orbit::before{content:"";position:absolute;inset:8%;border:1px dashed var(--ambient-line);border-radius:50%}
+.hero-orbit i{position:absolute;width:9px;height:9px;background:var(--accent);border-radius:50%;left:50%;top:-5px}
+.hero-orbit i:last-child{width:7px;height:7px;top:auto;left:50%;bottom:-4px;background:var(--bubblegum)}
+@keyframes flat-orbit{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.dot{animation:flat-status 2.8s ease-in-out infinite}
+@keyframes flat-status{0%,100%{transform:scale(1)}50%{transform:scale(1.22)}}
+@media(max-width:760px){
+  .blob-a{top:-25%;right:-56%}
+  .blob-b{left:-54%;bottom:-25%}
+  .blob-c{right:-43%;top:48%}
+  .ring-a{right:-49%;top:-12%}
+  .ring-b{left:-43%;bottom:-12%}
+  .atmosphere-sparks i:nth-child(n+5){display:none}
+  .hero-orbit{width:min(80%,300px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .blob,.atmosphere-ring,.atmosphere-sparks i,.hero-orbit,.dot{animation:none!important;will-change:auto}
+}
