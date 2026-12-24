@@ -11,7 +11,7 @@ PAGES = {
     "skills": ("Skills and Experience | Ram Martinez",
                "See Ram Martinez’s skills in web development, operations, communication, and creative service, with examples from his projects."),
     "work": ("Featured work and case studies | Ram Martinez",
-             "See how Ram Martinez built tournament registration for Chess United, volunteer signup for Champions Serve, and appointment requests for Denta Cure."),
+             "See how Ram Martinez built tournament registration for Chess United, volunteer signup for Champions Serve, and an appointment-system preview for Luminous Dental Wellness."),
     "contact": ("Contact Ram Martinez | First Things First Digital Solutions",
                 "Get in touch about a business website, appointment system, registration tool, or workflow project.")
 }
