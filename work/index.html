@@ -22,7 +22,7 @@
   <link rel="preload" href="/rammartinez/assets/merriweather-sans.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="/rammartinez/assets/lora.woff" as="font" type="font/woff" crossorigin>
   <script>try { const t=localStorage.getItem('rm-theme'); if(t==='light'||t==='dark') document.documentElement.dataset.theme=t; } catch(e) {}</script>
-  <link rel="stylesheet" href="/rammartinez/assets/portfolio.css?v=editorial-20261227">
+  <link rel="stylesheet" href="/rammartinez/assets/portfolio.css?v=kinetic-20261227">
 </head>
 <body>
   <a class="skip-link sr-only" href="#page-content">Skip to content</a>
@@ -145,7 +145,8 @@
             <div class="hero-stage" id="hero-stage">
               <div class="hero-orbit" aria-hidden="true"><i></i><i></i></div>
               <figure class="hero-portrait motion-frame" data-motion-frame>
-                <img src="/rammartinez/assets/about-ram-outdoors.svg" alt="Ram Martinez outdoors" width="579" height="869" fetchpriority="high" decoding="async">
+                <img class="hero-image-main" src="/rammartinez/assets/about-ram-outdoors.svg" alt="Ram Martinez outdoors" width="579" height="869" fetchpriority="high" decoding="async">
+                <img class="hero-image-second" src="/rammartinez/assets/about-ram-beach.svg" alt="" width="579" height="869" loading="lazy" decoding="async" aria-hidden="true">
                 <figcaption><span>Ram Martinez</span><span>Built with purpose.</span></figcaption>
               </figure>
               <div class="hero-portrait-index" aria-hidden="true">Faith. Family. Craft.</div>
@@ -201,7 +202,31 @@
           </div>
         </div>
       </div>
-      <div class="section">
+      <div class="container home-motion-wrap"><div class="motion-sequence" data-sequence>
+        <div class="sequence-stage">
+          <div class="sequence-top"><span>Built with purpose</span><a class="sequence-skip" href="#after-motion-home">Skip animation <span aria-hidden="true">↓</span></a></div>
+          <div class="sequence-window" aria-hidden="true">
+            <div class="sequence-track">
+              <article class="sequence-panel sequence-panel-1">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">F</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Built with purpose</span><strong>Faith.</strong><p>God first in everything.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Faith</span>
+            </article><article class="sequence-panel sequence-panel-2">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">L</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Built with purpose</span><strong>Learn.</strong><p>Still building. Always becoming.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Learn</span>
+            </article><article class="sequence-panel sequence-panel-3">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">B</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Built with purpose</span><strong>Build.</strong><p>Ideas made tangible.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Build</span>
+            </article>
+            </div>
+          </div>
+          <div class="sequence-footer" aria-hidden="true"><span class="sequence-dots"><i></i><i></i><i></i></span><span class="sequence-progress"><i></i></span><span>Keep scrolling</span></div>
+        </div>
+      </div></div>
+
+      <div id="after-motion-home" class="section">
         <div class="container">
           <div class="section-head">
             <div>
@@ -278,7 +303,31 @@
           <p data-reveal style="--i:2">Not just what I do, but who I am becoming: a man who puts God first, loves his family faithfully, serves through ministry, and approaches work as a responsibility and an opportunity to make a difference.</p>
         </div>
 
-        <div class="about-top">
+        <div class="motion-sequence" data-sequence>
+        <div class="sequence-stage">
+          <div class="sequence-top"><span>The person behind the screen</span><a class="sequence-skip" href="#after-motion-about">Skip animation <span aria-hidden="true">↓</span></a></div>
+          <div class="sequence-window" aria-hidden="true">
+            <div class="sequence-track">
+              <article class="sequence-panel sequence-panel-1">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">F</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">The person behind the screen</span><strong>God first.</strong><p>The foundation of everything.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Faith</span>
+            </article><article class="sequence-panel sequence-panel-2">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">F</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">The person behind the screen</span><strong>Family.</strong><p>Love, responsibility and presence.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Family</span>
+            </article><article class="sequence-panel sequence-panel-3">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">G</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">The person behind the screen</span><strong>Becoming.</strong><p>Faithful in the things I do.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Grow</span>
+            </article>
+            </div>
+          </div>
+          <div class="sequence-footer" aria-hidden="true"><span class="sequence-dots"><i></i><i></i><i></i></span><span class="sequence-progress"><i></i></span><span>Keep scrolling</span></div>
+        </div>
+      </div>
+
+        <div id="after-motion-about" class="about-top">
           <div class="identity" data-reveal>
             <span class="mono">A personal introduction</span>
             <div class="portraits motion-frame" data-motion-frame role="group" aria-label="Portraits of Ram">
@@ -386,7 +435,31 @@
           <p data-reveal style="--i:2">Websites and tools I've built, with the problem, my role, and what changed. My latest experiments and work in progress appear alongside live projects.</p>
         </div>
 
-        <section class="featured-cases" aria-labelledby="featured-cases-title">
+        <div class="motion-sequence" data-sequence>
+        <div class="sequence-stage">
+          <div class="sequence-top"><span>Ideas made tangible</span><a class="sequence-skip" href="#after-motion-work">Skip animation <span aria-hidden="true">↓</span></a></div>
+          <div class="sequence-window" aria-hidden="true">
+            <div class="sequence-track">
+              <article class="sequence-panel sequence-panel-1">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">D</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Ideas made tangible</span><strong>Design.</strong><p>Responsive experiences for real people.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Design</span>
+            </article><article class="sequence-panel sequence-panel-2">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">B</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Ideas made tangible</span><strong>Build.</strong><p>Websites, bookings and practical systems.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Build</span>
+            </article><article class="sequence-panel sequence-panel-3">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">I</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Ideas made tangible</span><strong>Improve.</strong><p>Test, refine, and make things useful.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Improve</span>
+            </article>
+            </div>
+          </div>
+          <div class="sequence-footer" aria-hidden="true"><span class="sequence-dots"><i></i><i></i><i></i></span><span class="sequence-progress"><i></i></span><span>Keep scrolling</span></div>
+        </div>
+      </div>
+
+        <section id="after-motion-work" class="featured-cases" aria-labelledby="featured-cases-title">
   <p class="eyebrow">Selected projects</p><h2 id="featured-cases-title">Three things I built for real people</h2>
   <article class="case-study" id="case-chess">
   <div class="case-image motion-frame" data-motion-frame><img class="case-media" src="/rammartinez/assets/case-chess.webp" width="1080" height="606" alt="Chess United tournament registration page" loading="lazy" decoding="async"></div>
@@ -569,7 +642,31 @@
           <p data-reveal style="--i:2">My faith isn't separate from the rest of my life. It's the foundation I want shaping my relationships, my leadership, and the way I show up for people.</p>
         </div>
 
-        <div class="ministry-grid">
+        <div class="motion-sequence" data-sequence>
+        <div class="sequence-stage">
+          <div class="sequence-top"><span>Faith expressed through service</span><a class="sequence-skip" href="#after-motion-ministry">Skip animation <span aria-hidden="true">↓</span></a></div>
+          <div class="sequence-window" aria-hidden="true">
+            <div class="sequence-track">
+              <article class="sequence-panel sequence-panel-1">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">W</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Faith expressed through service</span><strong>Worship.</strong><p>Serve people. Honor God.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Worship</span>
+            </article><article class="sequence-panel sequence-panel-2">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">D</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Faith expressed through service</span><strong>Disciple.</strong><p>Walk with people and encourage growth.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Disciple</span>
+            </article><article class="sequence-panel sequence-panel-3">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">M</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Faith expressed through service</span><strong>Mission.</strong><p>Point others toward Jesus.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Mission</span>
+            </article>
+            </div>
+          </div>
+          <div class="sequence-footer" aria-hidden="true"><span class="sequence-dots"><i></i><i></i><i></i></span><span class="sequence-progress"><i></i></span><span>Keep scrolling</span></div>
+        </div>
+      </div>
+
+        <div id="after-motion-ministry" class="ministry-grid">
           <article class="ministry-main" data-reveal>
             <p class="eyebrow">Champions' Community</p>
             <h2>Serve people.<br><em>Honor God.</em></h2>
@@ -609,7 +706,31 @@
           <p data-reveal style="--i:2">I like work that combines communication, practical problem-solving, technology, and a chance to make something better than I found it. I'm still growing, and I enjoy that part too.</p>
         </div>
 
-        <div class="skill-grid">
+        <div class="motion-sequence" data-sequence>
+        <div class="sequence-stage">
+          <div class="sequence-top"><span>Different skills. One direction.</span><a class="sequence-skip" href="#after-motion-skills">Skip animation <span aria-hidden="true">↓</span></a></div>
+          <div class="sequence-window" aria-hidden="true">
+            <div class="sequence-track">
+              <article class="sequence-panel sequence-panel-1">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">P</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Different skills. One direction.</span><strong>Connect.</strong><p>Communication and collaboration.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">People</span>
+            </article><article class="sequence-panel sequence-panel-2">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">S</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Different skills. One direction.</span><strong>Solve.</strong><p>Systems and practical problem-solving.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Systems</span>
+            </article><article class="sequence-panel sequence-panel-3">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">C</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">Different skills. One direction.</span><strong>Create.</strong><p>Creative service and web experiences.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Create</span>
+            </article>
+            </div>
+          </div>
+          <div class="sequence-footer" aria-hidden="true"><span class="sequence-dots"><i></i><i></i><i></i></span><span class="sequence-progress"><i></i></span><span>Keep scrolling</span></div>
+        </div>
+      </div>
+
+        <div id="after-motion-skills" class="skill-grid">
           <article class="skill" data-reveal style="--i:0"><h2>Communication &amp; people</h2><p>Public speaking, written communication, coordination, clear explanations, and working with different kinds of people.</p><div class="skill-tags"><span>Speaking</span><span>Collaboration</span><span>Coordination</span></div><a class="proof-link" href="/rammartinez/work/#case-chess">Tournament registration and check-in →</a></article>
           <article class="skill" data-reveal style="--i:1"><h2>Operations &amp; admin</h2><p>Helping manage details, follow-ups, schedules, records, vendor communication, and day-to-day administrative workflows.</p><div class="skill-tags"><span>Executive support</span><span>Admin</span><span>Customer service</span></div><a class="proof-link" href="/rammartinez/work/#case-serve">Volunteer signup workflow →</a></article>
           <article class="skill" data-reveal style="--i:2"><h2>Web experiences</h2><p>Building responsive pages, shaping visual direction, adding interactions, testing functionality, and iterating on user experience.</p><div class="skill-tags"><span>HTML/CSS</span><span>JavaScript</span><span>UI ideas</span></div><a class="proof-link" href="/rammartinez/work/#case-luminous">Clinic website and booking →</a></article>
@@ -634,7 +755,31 @@
           <p data-reveal style="--i:2">Tell me what you’re building, who it’s for, and when you need it.</p>
         </div>
 
-        <div class="contact-grid">
+        <div class="motion-sequence" data-sequence>
+        <div class="sequence-stage">
+          <div class="sequence-top"><span>The next chapter</span><a class="sequence-skip" href="#after-motion-contact">Skip animation <span aria-hidden="true">↓</span></a></div>
+          <div class="sequence-window" aria-hidden="true">
+            <div class="sequence-track">
+              <article class="sequence-panel sequence-panel-1">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">L</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">The next chapter</span><strong>Tell me.</strong><p>What are you building?</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Listen</span>
+            </article><article class="sequence-panel sequence-panel-2">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">C</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">The next chapter</span><strong>Make it.</strong><p>Turn your idea into a useful project.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Create</span>
+            </article><article class="sequence-panel sequence-panel-3">
+              <div class="sequence-art" aria-hidden="true"><span class="sequence-rings"></span><span class="sequence-glyph">T</span><span class="sequence-star">✳</span></div>
+              <div class="sequence-panel-copy"><span class="sequence-label">The next chapter</span><strong>Together.</strong><p>Let’s start a conversation.</p></div>
+              <span class="sequence-ghost" aria-hidden="true">Together</span>
+            </article>
+            </div>
+          </div>
+          <div class="sequence-footer" aria-hidden="true"><span class="sequence-dots"><i></i><i></i><i></i></span><span class="sequence-progress"><i></i></span><span>Keep scrolling</span></div>
+        </div>
+      </div>
+
+        <div id="after-motion-contact" class="contact-grid">
           <div class="contact-panel" data-reveal>
             <p class="eyebrow">Open to a good conversation</p>
             <h2>Have an idea?<br><em>Let's talk.</em></h2>
@@ -946,34 +1091,96 @@
       window.addEventListener('scroll', queueProgress, { passive: true });
       window.addEventListener('resize', queueProgress, { passive: true });
 
-      /* Scroll-linked editorial motion: one passive, requestAnimationFrame-driven update.
-         All content stays present when JavaScript or animation is unavailable. */
+      /* Kinetic choreography: scroll is the timeline; every route has its own three-panel film.
+         Measure first, then apply styles in one animation frame. All controls and content remain
+         available, even when motion is reduced or JavaScript is absent. */
       const sceneFrames = $$('[data-motion-frame]');
       const heroScene = $('[data-motion-hero]');
-
-      const clamp = v => Math.min(1, Math.max(0, v));
-      function updateEditorialMotion() {
-        const vh = window.innerHeight || 1;
-        const animate = !motion.matches && window.innerWidth > 760;
-        if (heroScene && !heroScene.closest('[hidden]')) {
-          const progress = animate ? clamp(window.scrollY / Math.max(vh, 640)) : 0;
-          root.style.setProperty('--hero-scroll', progress.toFixed(3));
-        } else root.style.setProperty('--hero-scroll', '0');
-        sceneFrames.forEach(frame => {
-          if (frame.closest('[hidden]')) return;
-          const r = frame.getBoundingClientRect();
-          if (!animate || r.bottom < -60 || r.top > vh + 100) {
-            if (!animate) { frame.style.setProperty('--shift', '0px'); frame.style.setProperty('--enter', '1'); }
-            return;
-          }
-          const p = clamp((vh - r.top)/(vh + r.height));
-          const entry = clamp((vh - r.top)/(Math.min(r.height, vh)*.72));
-          const shift = (p - .5) * Math.min(frame.classList.contains('editorial-image') ? 26 : 54,r.height*.10);
-          frame.style.setProperty('--shift', shift.toFixed(2)+'px');
-          frame.style.setProperty('--enter', entry.toFixed(3));
+      const sequences = $$('[data-sequence]');
+      const kineticItems = $$('.path-card,.now-card,.case-copy,.work-card,.identity,.opening,.story,.priority,.talent,.ministry-main,.ministry-item,.scripture,.skill,.contact-panel,.contact-side,.next,.section-head,.featured-cases > h2');
+      const headings = $$('.page-head h1');
+      const kineticHeadings = $$('.page-head');
+      const footer = $('footer');
+      const clamp = v => Math.min(1,Math.max(0,v));
+      // Split only page headline text nodes, preserving semantic emphasis, spaces, and selectable text.
+      headings.forEach(h => {
+        const walker = doc.createTreeWalker(h, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while(walker.nextNode()) nodes.push(walker.currentNode);
+        let i=0;
+        nodes.forEach(node => {
+          const fragment=doc.createDocumentFragment();
+          node.textContent.split(/(\s+)/).filter(Boolean).forEach(word => {
+            if(/^\s+$/.test(word)) fragment.append(word);
+            else {
+              const wrap=doc.createElement('span'), content=doc.createElement('span');
+              wrap.className='kinetic-word'; content.className='kinetic-word-inner';
+              content.textContent=word; content.style.setProperty('--word-i',i++);
+              wrap.append(content); fragment.append(wrap);
+            }
+          });
+          node.replaceWith(fragment);
         });
+      });
+      kineticItems.forEach((el,i)=>{el.classList.add('kinetic-item');el.dataset.motionSide=i%2?'1':'-1'});
+      function updateEditorialMotion(){
+        const vh=window.innerHeight||1, mobile=window.innerWidth<=760;
+        const animate=!motion.matches;
+        root.classList.toggle('kinetic-on',animate);
+        const writes=[];
+        const props=(el,values)=>writes.push([el,values]);
+        const shown = el => !el.closest('[hidden]');
+        if(heroScene && shown(heroScene)){
+          const progress=animate?clamp(window.scrollY/Math.max(vh*.65,380)):0;
+          const artRect=heroScene.getBoundingClientRect();
+          const portrait=animate?(mobile?clamp((vh*.74-artRect.top)/Math.max(1,artRect.height*.74)):progress):0;
+          props(root,{'--hero-scroll':progress.toFixed(3),'--portrait-scroll':portrait.toFixed(3)});
+        } else props(root,{'--hero-scroll':'0','--portrait-scroll':'0'});
+        // Horizontal panels move in both directions when the visitor scrolls back.
+        sequences.forEach(el=>{
+          if(!shown(el))return;
+          const stage=el.querySelector('.sequence-stage');
+          const r=el.getBoundingClientRect(), stageHeight=stage.offsetHeight;
+          const top = parseFloat(getComputedStyle(stage).top)||0;
+          const travel=Math.max(1,r.height-stageHeight);
+          const p=animate?clamp((top-r.top)/travel):0;
+          props(el,{'--seq-progress':p.toFixed(4),'--seq-x':(-p*200/3).toFixed(4)+'%','--seq-spin':(p*150).toFixed(2)+'deg','--seq-pan':(p*2-1).toFixed(3)});
+          const n=Math.round(p*2);
+          if(el.dataset.panel!==String(n))el.dataset.panel=String(n);
+        });
+        sceneFrames.forEach(frame=>{
+          if(!shown(frame))return;
+          const r=frame.getBoundingClientRect();
+          const p=animate?clamp((vh-r.top)/(vh+r.height)):0.5;
+          const entry=animate?clamp((vh-r.top)/(Math.min(r.height,vh)*.76)):1;
+          const amount=frame.classList.contains('editorial-image')?Math.min(70,r.height*.22):Math.min(105,r.height*.24);
+          props(frame,{'--shift':((p-.5)*amount).toFixed(2)+'px','--enter':entry.toFixed(3),'--image-scale':(1+(1-entry)*.20).toFixed(3)});
+        });
+        kineticHeadings.forEach(el=>{
+          if(!shown(el))return;
+          const r=el.getBoundingClientRect();
+          const t=animate?clamp((vh*.18-r.top)/Math.max(r.height,vh*.55)):0;
+          props(el,{'--heading-x':(Math.min(mobile?34:86,Math.max(0,window.innerWidth-r.right-2))*t).toFixed(2)+'px','--heading-y':(-t*(mobile?22:48)).toFixed(2)+'px','--heading-track':(t*.065).toFixed(4)+'em'});
+        });
+        kineticItems.forEach(el=>{
+          if(!shown(el)||el.classList.contains('is-hidden'))return;
+          const r=el.getBoundingClientRect();
+          // Large, reversible title motion without moving any clickable card or layout.
+          const entry=animate?clamp((vh-r.top)/(Math.min(r.height,vh)*.68)):1;
+          const s=Number(el.dataset.motionSide);
+          const room=Math.max(0,s>0?window.innerWidth-r.right-2:r.left-2);
+          const x=(1-entry)*Math.min(mobile?30:84,room)*s;
+          const y=(1-entry)*(mobile?26:52);
+          props(el,{'--item-x':x.toFixed(2)+'px','--item-y':y.toFixed(2)+'px','--item-line':entry.toFixed(3),'--item-opacity':(.5+.5*entry).toFixed(3)});
+        });
+        if(footer){
+          const r=footer.getBoundingClientRect();
+          const p=animate?clamp((vh-r.top)/(vh+r.height)):0.5;
+          props(footer,{'--footer-shift':((.5-p)*(mobile?100:300)).toFixed(2)+'px'});
+        }
+        writes.forEach(([el,values])=>Object.entries(values).forEach(([k,v])=>el.style.setProperty(k,v)));
       }
-      motion.addEventListener?.('change', queueProgress);
+      motion.addEventListener?.('change',queueProgress);
       window.addEventListener('pageshow',queueProgress);
       window.addEventListener('load',queueProgress);
 
