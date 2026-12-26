@@ -22,7 +22,7 @@
   <link rel="preload" href="/rammartinez/assets/merriweather-sans.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="/rammartinez/assets/lora.woff" as="font" type="font/woff" crossorigin>
   <script>try { const t=localStorage.getItem('rm-theme'); if(t==='light'||t==='dark') document.documentElement.dataset.theme=t; } catch(e) {}</script>
-  <link rel="stylesheet" href="/rammartinez/assets/portfolio.css?v=motion-20261224">
+  <link rel="stylesheet" href="/rammartinez/assets/portfolio.css?v=editorial-20261227">
 </head>
 <body>
   <a class="skip-link sr-only" href="#page-content">Skip to content</a>
@@ -86,6 +86,7 @@
       <a href="/rammartinez/skills/" data-route="skills" style="--i:4">Skills</a>
       <a href="/rammartinez/contact/" data-route="contact" style="--i:5">Let's talk</a>
     </nav>
+    <div class="menu-visual" aria-hidden="true"><div class="menu-visual-orbit"></div><span>Built with</span><strong>purpose.</strong><span class="menu-visual-motto">God first · Faithful in everything</span></div>
     <p class="mobile-menu-foot mono">God first · Faithful in everything</p>
   </div>
 
@@ -124,7 +125,7 @@
     <section class="page home-page" data-page="home" aria-labelledby="home-title" hidden>
       <div class="hero">
         <div class="container hero-grid">
-          <div class="hero-copy">
+          <div class="hero-copy" data-motion-copy>
             <div class="hero-badge"><span class="dot" aria-hidden="true"></span> A life in progress</div>
             <p class="eyebrow hero-fade d1">God · Family · Ministry · Work</p>
             <h1 class="hero-title" id="home-title" tabindex="-1">
@@ -140,9 +141,14 @@
             <p class="hero-note hero-fade d4"><i aria-hidden="true"></i> I've learned how to learn. Still building. Always becoming.</p>
           </div>
 
-          <div class="hero-art" id="hero-art">
+          <div class="hero-art" id="hero-art" data-motion-hero>
             <div class="hero-stage" id="hero-stage">
               <div class="hero-orbit" aria-hidden="true"><i></i><i></i></div>
+              <figure class="hero-portrait motion-frame" data-motion-frame>
+                <img src="/rammartinez/assets/about-ram-outdoors.svg" alt="Ram Martinez outdoors" width="579" height="869" fetchpriority="high" decoding="async">
+                <figcaption><span>Ram Martinez</span><span>Built with purpose.</span></figcaption>
+              </figure>
+              <div class="hero-portrait-index" aria-hidden="true">Faith. Family. Craft.</div>
               <div class="glass-card">
                 <div class="card-top">
                   <span class="mono">What guides me</span>
@@ -167,6 +173,34 @@
       </div>
       <p class="sr-only">God first. Family. Ministry. Work. Learn. Build. Serve.</p>
 
+      <div class="section feature-section" data-motion-section>
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-reveal>Selected work</p>
+              <h2 data-reveal style="--i:1">A few things I've <em>built.</em></h2>
+              <p data-reveal style="--i:2">Real projects, built around real needs.</p>
+            </div>
+            <a class="btn btn-ghost magnetic" href="/rammartinez/work/" data-reveal style="--i:2">See all projects <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="editorial-projects">
+            <a class="editorial-project" href="/rammartinez/work/#case-luminous" data-reveal>
+              <div class="editorial-image motion-frame" data-motion-frame><img src="/rammartinez/assets/case-luminous.svg" width="1080" height="689" alt="Luminous Dental Wellness website preview" loading="lazy" decoding="async"></div>
+              <div class="editorial-project-title"><div><p class="project-kicker">Dental · Website and booking preview</p><h3>Luminous Dental Wellness</h3></div><span class="editorial-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></span></div>
+              <p class="feature-description">A warm, welcoming dental website with a guided appointment preview and a staff calendar designed around real clinic workflows.</p>
+              <span class="feature-detail">Explore the case study <span aria-hidden="true">→</span></span>
+            </a>
+            <a class="editorial-project" href="/rammartinez/work/#case-chess" data-reveal style="--i:1">
+              <div class="editorial-image motion-frame" data-motion-frame><img src="/rammartinez/assets/case-chess.webp" width="1080" height="606" alt="Chess United tournament registration website" loading="lazy" decoding="async"></div>
+              <div class="editorial-project-title"><div><p class="project-kicker">Community · Event registration</p><h3>Chess United</h3></div><span class="editorial-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></span></div>
+            </a>
+            <a class="editorial-project" href="/rammartinez/work/#case-serve" data-reveal style="--i:2">
+              <div class="editorial-image motion-frame" data-motion-frame><img src="/rammartinez/assets/case-serve.webp" width="1080" height="607" alt="Champions Serve volunteer signup welcome screen" loading="lazy" decoding="async"></div>
+              <div class="editorial-project-title"><div><p class="project-kicker">Ministry · Web and Android TV</p><h3>Champions Serve</h3></div><span class="editorial-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></span></div>
+            </a>
+          </div>
+        </div>
+      </div>
       <div class="section">
         <div class="container">
           <div class="section-head">
@@ -233,23 +267,6 @@
         </div>
       </div>
 
-      <div class="section">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow" data-reveal>Selected work</p>
-              <h2 data-reveal style="--i:1">A few things I've <em>built.</em></h2>
-            </div>
-            <a class="btn btn-ghost magnetic" href="/rammartinez/work/" data-reveal style="--i:2">See all projects</a>
-          </div>
-
-          <div class="feature-list">
-  <a class="feature-row" href="/rammartinez/work/#case-chess"><h3>Chess United</h3><span class="fc">Community · Event registration</span></a>
-  <a class="feature-row" href="/rammartinez/work/#case-serve"><h3>Champions Serve</h3><span class="fc">Ministry · Web and Android TV</span></a>
-  <a class="feature-row" href="/rammartinez/work/#case-luminous"><h3>Luminous Dental Wellness</h3><span class="fc">Dental · Website and booking preview</span></a>
-</div>
-        </div>
-      </section>
     </section>
 
     <!-- ============================ ABOUT ============================ -->
@@ -264,7 +281,7 @@
         <div class="about-top">
           <div class="identity" data-reveal>
             <span class="mono">A personal introduction</span>
-            <div class="portraits" role="group" aria-label="Portraits of Ram">
+            <div class="portraits motion-frame" data-motion-frame role="group" aria-label="Portraits of Ram">
               <img class="portrait-lead" src="/rammartinez/assets/about-ram-outdoors.svg" alt="Ram Martinez standing outdoors" width="579" height="869" loading="lazy" decoding="async">
               <img class="portrait-support" src="/rammartinez/assets/about-ram-pool.svg" alt="Ram Martinez by a pool" width="579" height="869" loading="lazy" decoding="async">
               <img class="portrait-support" src="/rammartinez/assets/about-ram-beach.svg" alt="Ram Martinez at the beach" width="579" height="869" loading="lazy" decoding="async">
@@ -372,19 +389,19 @@
         <section class="featured-cases" aria-labelledby="featured-cases-title">
   <p class="eyebrow">Selected projects</p><h2 id="featured-cases-title">Three things I built for real people</h2>
   <article class="case-study" id="case-chess">
-  <img class="case-media" src="/rammartinez/assets/case-chess.webp" width="1080" height="606" alt="Chess United tournament registration page" loading="lazy" decoding="async">
+  <div class="case-image motion-frame" data-motion-frame><img class="case-media" src="/rammartinez/assets/case-chess.webp" width="1080" height="606" alt="Chess United tournament registration page" loading="lazy" decoding="async"></div>
   <div class="case-copy"><p class="eyebrow">Community · Event registration</p><h3>Chess United</h3>
   <dl><dt>Problem</dt><dd>Players needed one place to find events and register. Organizers needed a clearer check-in workflow.</dd><dt>My role and what I built</dt><dd>I maintain the community website and built tournament registration, organizer check-in, and a dedicated Chess Mastery book page. Recent updates include campaign pages, a refreshed event calendar, community galleries, and simpler site navigation.</dd><dt>What changed</dt><dd>Players can register online and organizers can review the event roster and check people in.</dd></dl>
   <div class="case-actions"><a class="btn btn-primary" href="https://chessunited.pages.dev" target="_blank" rel="noopener noreferrer">Visit live site<span class="sr-only">: Chess United</span></a><a class="btn btn-ghost" href="https://github.com/RammyJo/chessunited" target="_blank" rel="noopener noreferrer">View code<span class="sr-only">: Chess United</span></a></div></div>
 </article>
 <article class="case-study" id="case-serve">
-  <img class="case-media" src="/rammartinez/assets/case-serve.webp" width="1080" height="607" alt="Champions Serve volunteer signup welcome screen" loading="lazy" decoding="async">
+  <div class="case-image motion-frame" data-motion-frame><img class="case-media" src="/rammartinez/assets/case-serve.webp" width="1080" height="607" alt="Champions Serve volunteer signup welcome screen" loading="lazy" decoding="async"></div>
   <div class="case-copy"><p class="eyebrow">Ministry · Web and Android TV</p><h3>Champions Serve</h3>
   <dl><dt>Problem</dt><dd>Volunteer signups had to work on phones and on an older shared Android TV.</dd><dt>My role and what I built</dt><dd>I built a web signup and a remote-friendly native TV kiosk. Both send role and team selections to the same system.</dd><dt>What changed</dt><dd>A real signup submitted on the TV appeared in the same records used by staff.</dd></dl>
   <div class="case-actions"><a class="btn btn-primary" href="https://church-volunteer-signup.pages.dev/" target="_blank" rel="noopener noreferrer">Visit live site<span class="sr-only">: Champions Serve</span></a><a class="btn btn-ghost" href="https://github.com/RammyJo/Volunteer-Signup" target="_blank" rel="noopener noreferrer">View code<span class="sr-only">: Champions Serve</span></a></div></div>
 </article>
 <article class="case-study" id="case-luminous">
-  <img class="case-media" src="/rammartinez/assets/case-luminous.svg" width="1080" height="689" alt="Public preview of the Luminous Dental Wellness homepage, with warm neutral colors and clinic photography" loading="lazy" decoding="async">
+  <div class="case-image motion-frame" data-motion-frame><img class="case-media" src="/rammartinez/assets/case-luminous.svg" width="1080" height="689" alt="Public preview of the Luminous Dental Wellness homepage, with warm neutral colors and clinic photography" loading="lazy" decoding="async"></div>
   <div class="case-copy"><p class="eyebrow">Dental · Website and booking preview</p><h3>Luminous Dental Wellness</h3>
   <dl><dt>Problem</dt><dd>A dental wellness clinic needed a welcoming online experience and a clearer way to manage visit requests.</dd><dt>My role and what I built</dt><dd>I designed a responsive multi-page website with a clinic gallery, care information, a guided appointment request, and a staff calendar with confirmation and decline workflows.</dd><dt>What it demonstrates</dt><dd>Patients can explore the clinic and try a guided booking flow. Staff can review sample requests and manage the calendar. The public preview uses simulated SMS and does not reserve real appointments.</dd></dl>
   <div class="case-actions"><a class="btn btn-primary" href="https://luminous-dental-wellness.pages.dev/" target="_blank" rel="noopener noreferrer">Visit website preview<span class="sr-only">: Luminous Dental Wellness</span></a><a class="btn btn-ghost" href="https://luminous-dental-wellness.pages.dev/appointment" target="_blank" rel="noopener noreferrer">Explore booking demo<span class="sr-only">: Luminous Dental Wellness</span></a></div></div>
@@ -739,7 +756,7 @@
         closeExplore(false);
         if (route === 'home') playHero();
 
-        const anchor = route === 'work' && /^#case-(chess|serve|luminous|denta)$/.test(location.hash) && doc.getElementById(location.hash.slice(1));
+        const anchor = route === 'work' && /^#case-(chess|serve|luminous|denta)$/.test(location.hash) && doc.getElementById(location.hash.slice(1) === 'case-denta' ? 'case-luminous' : location.hash.slice(1));
         if (anchor) requestAnimationFrame(() => anchor.scrollIntoView({ behavior: 'instant', block: 'start' }));
         else window.scrollTo(0, 0);
 
@@ -923,10 +940,42 @@
         const pct = scrollable > 0 ? Math.min(100, Math.max(0, (window.scrollY / scrollable) * 100)) : 0;
         progressBar.style.width = pct + '%';
         header.classList.toggle('is-scrolled', window.scrollY > 12);
+        updateEditorialMotion();
       }
       const queueProgress = () => { if (!progressTick) progressTick = requestAnimationFrame(updateProgress); };
       window.addEventListener('scroll', queueProgress, { passive: true });
       window.addEventListener('resize', queueProgress, { passive: true });
+
+      /* Scroll-linked editorial motion: one passive, requestAnimationFrame-driven update.
+         All content stays present when JavaScript or animation is unavailable. */
+      const sceneFrames = $$('[data-motion-frame]');
+      const heroScene = $('[data-motion-hero]');
+
+      const clamp = v => Math.min(1, Math.max(0, v));
+      function updateEditorialMotion() {
+        const vh = window.innerHeight || 1;
+        const animate = !motion.matches && window.innerWidth > 760;
+        if (heroScene && !heroScene.closest('[hidden]')) {
+          const progress = animate ? clamp(window.scrollY / Math.max(vh, 640)) : 0;
+          root.style.setProperty('--hero-scroll', progress.toFixed(3));
+        } else root.style.setProperty('--hero-scroll', '0');
+        sceneFrames.forEach(frame => {
+          if (frame.closest('[hidden]')) return;
+          const r = frame.getBoundingClientRect();
+          if (!animate || r.bottom < -60 || r.top > vh + 100) {
+            if (!animate) { frame.style.setProperty('--shift', '0px'); frame.style.setProperty('--enter', '1'); }
+            return;
+          }
+          const p = clamp((vh - r.top)/(vh + r.height));
+          const entry = clamp((vh - r.top)/(Math.min(r.height, vh)*.72));
+          const shift = (p - .5) * Math.min(frame.classList.contains('editorial-image') ? 26 : 54,r.height*.10);
+          frame.style.setProperty('--shift', shift.toFixed(2)+'px');
+          frame.style.setProperty('--enter', entry.toFixed(3));
+        });
+      }
+      motion.addEventListener?.('change', queueProgress);
+      window.addEventListener('pageshow',queueProgress);
+      window.addEventListener('load',queueProgress);
 
       /* ---------------- reveals ---------------- */
       $$('[data-reveal]').forEach(el => {
@@ -1026,7 +1075,7 @@
       if (initial === 'home') playHero();
 
       if (initial === 'work' && /^#case-(chess|serve|luminous|denta)$/.test(location.hash)) {
-        const target = doc.getElementById(location.hash.slice(1));
+        const target = doc.getElementById(location.hash.slice(1) === 'case-denta' ? 'case-luminous' : location.hash.slice(1));
         if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: 'instant', block: 'start' }));
       }
     })();

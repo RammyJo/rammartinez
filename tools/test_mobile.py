@@ -110,7 +110,7 @@ with sync_playwright() as pw:
     page.locator('.mobile-nav').get_by_role("link",name="Work").tap()
     expect(page.locator('#work-title')).to_be_visible()
     no_overflow(page)
-    for key in ("chess","serve","denta"):
+    for key in ("chess","serve","luminous"):
         page.goto(urljoin(BASE,f"work/#case-{key}"),wait_until="load")
         card=page.locator(f"#case-{key}")
         card.scroll_into_view_if_needed()
