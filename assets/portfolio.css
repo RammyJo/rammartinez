@@ -1106,3 +1106,10 @@ html{overflow-x:clip}
 }
 @media(hover:none) and (pointer:coarse){.site-header .menu-toggle{display:inline-flex!important}.site-header .nav-links{display:none!important}}
 
+/* Width fallback also covers browsers that report no primary pointer. */
+@media(min-width:641px){.site-header .menu-toggle{display:none!important}.site-header .nav-links{display:flex!important;align-items:center}.site-header .nav-cta{display:inline-flex!important}}
+@media(min-width:761px) and (max-width:1080px){.site-header .nav-wrap{gap:12px}.site-header .brand-logo{width:clamp(132px,17vw,180px)}.site-header .nav-links{gap:clamp(10px,1.4vw,18px);white-space:nowrap}.site-header .nav-tools{gap:8px}.site-header .nav-cta{font-size:13px;padding:12px 17px;min-height:42px}}
+@media(min-width:641px) and (max-width:760px){.site-header .nav-wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand tools" "links links";height:auto;min-height:76px;padding-top:8px;padding-bottom:10px;row-gap:7px}.site-header .brand{grid-area:brand}.site-header .nav-tools{grid-area:tools;justify-self:end}.site-header .nav-links{grid-area:links;justify-content:center;gap:clamp(12px,3vw,24px);overflow-x:auto;scrollbar-width:none}.site-header .nav-links::-webkit-scrollbar{display:none}.site-header .nav-link{white-space:nowrap}}
+@media(hover:none) and (pointer:coarse){.site-header .menu-toggle{display:inline-flex!important}.site-header .nav-links{display:none!important}.site-header .nav-wrap{display:flex;height:78px;min-height:0;padding-top:0;padding-bottom:0}}
+@media(max-width:640px) and (hover:none) and (pointer:coarse){.site-header .nav-wrap{height:68px}}
+
