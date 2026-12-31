@@ -1092,3 +1092,17 @@ html{overflow-x:clip}
 :where(h1,h2,h3,h4,h5,h6) em,:where(h1,h2,h3,h4,h5,h6) .accent,:where(h1,h2,h3,h4,h5,h6) .mint,.hero-title .mint,.hero-title .line em,.chapter-statement em,.chapter-ministry-line em,.chapter-skills-line>span:nth-child(2){color:inherit!important;-webkit-text-fill-color:currentColor!important;font-family:inherit!important;font-style:normal!important;font-weight:inherit!important;letter-spacing:inherit!important;background:none!important}
 .hero-title .mint::after{display:none!important}
 
+/* Device-based navigation: a narrow desktop window is still desktop. */
+@media(hover:hover) and (pointer:fine){
+.site-header .menu-toggle{display:none!important}
+.site-header .nav-links{display:flex!important;align-items:center}
+.site-header .nav-cta{display:inline-flex!important}
+}
+@media(hover:hover) and (pointer:fine) and (max-width:1080px){
+.site-header .nav-wrap{gap:14px}.site-header .brand-logo{width:clamp(132px,17vw,180px)}.site-header .nav-links{gap:clamp(10px,1.4vw,18px);white-space:nowrap}.site-header .nav-tools{gap:8px}.site-header .nav-cta{font-size:13px;padding:12px 17px;min-height:42px}
+}
+@media(hover:hover) and (pointer:fine) and (max-width:760px){
+.site-header .nav-wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand tools" "links links";height:auto;min-height:76px;padding-top:8px;padding-bottom:10px;row-gap:7px}.site-header .brand{grid-area:brand}.site-header .nav-tools{grid-area:tools;justify-self:end}.site-header .nav-links{grid-area:links;justify-content:center;gap:clamp(12px,3vw,24px);overflow-x:auto;scrollbar-width:none}.site-header .nav-links::-webkit-scrollbar{display:none}.site-header .nav-link{white-space:nowrap}.site-header .nav-cta{padding:10px 12px;font-size:12px;min-height:38px}
+}
+@media(hover:none) and (pointer:coarse){.site-header .menu-toggle{display:inline-flex!important}.site-header .nav-links{display:none!important}}
+
