@@ -1088,3 +1088,7 @@ html{overflow-x:clip}
 .site-header .nav-cta{background:var(--action);color:#fff;border-color:var(--action);font-size:14px;font-weight:700;line-height:1.15;padding:14px 24px;min-height:46px;white-space:nowrap;box-shadow:0 5px 14px rgba(87,56,208,.22);transition:background .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.site-header .nav-cta:hover,.site-header .nav-cta:focus-visible{background:var(--action-hover);border-color:var(--action-hover);color:#fff;transform:translateY(-1px);box-shadow:0 7px 18px rgba(87,56,208,.3)}.mobile-nav a[data-route="contact"]{color:var(--accent);font-weight:700}
 @media(max-width:640px){.site-header .nav-cta{display:none}.hero-copy .btn-primary{min-height:48px;font-weight:700}}
 
+/* Natural editorial typography: no selectively colored or italic headline phrases. */
+:where(h1,h2,h3,h4,h5,h6) em,:where(h1,h2,h3,h4,h5,h6) .accent,:where(h1,h2,h3,h4,h5,h6) .mint,.hero-title .mint,.hero-title .line em,.chapter-statement em,.chapter-ministry-line em,.chapter-skills-line>span:nth-child(2){color:inherit!important;-webkit-text-fill-color:currentColor!important;font-family:inherit!important;font-style:normal!important;font-weight:inherit!important;letter-spacing:inherit!important;background:none!important}
+.hero-title .mint::after{display:none!important}
+
