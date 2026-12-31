@@ -964,26 +964,7 @@
       const kineticHeadings = $$('.page-head');
       const footer = $('footer');
       const clamp = v => Math.min(1,Math.max(0,v));
-      // Split only page headline text nodes, preserving semantic emphasis, spaces, and selectable text.
-      headings.forEach(h => {
-        const walker = doc.createTreeWalker(h, NodeFilter.SHOW_TEXT);
-        const nodes = [];
-        while(walker.nextNode()) nodes.push(walker.currentNode);
-        let i=0;
-        nodes.forEach(node => {
-          const fragment=doc.createDocumentFragment();
-          node.textContent.split(/(\s+)/).filter(Boolean).forEach(word => {
-            if(/^\s+$/.test(word)) fragment.append(word);
-            else {
-              const wrap=doc.createElement('span'), content=doc.createElement('span');
-              wrap.className='kinetic-word'; content.className='kinetic-word-inner';
-              content.textContent=word; content.style.setProperty('--word-i',i++);
-              wrap.append(content); fragment.append(wrap);
-            }
-          });
-          node.replaceWith(fragment);
-        });
-      });
+      // Keep every headline as one typographic unit; never slide its words independently.
       kineticItems.forEach((el,i)=>{el.classList.add('kinetic-item');el.dataset.motionSide=i%2?'1':'-1'});
       function updateEditorialMotion(){
         const vh=window.innerHeight||1, mobile=window.innerWidth<=760;
@@ -1065,6 +1046,17 @@
         $$('[data-reveal]').forEach(el => el.classList.add('in'));
       }
 
+      /* Animate separators independently from text, once as they enter view. */
+      const ruleTargets = $('.chapter-interlude,.founder-principles article,.editorial-project-title,.case-study,.principle,.footer-bottom,.skill,.chapter-ministry-line>div>span,.chapter-project-links>a,.chapter-priorities>span,.path-card,.now-card,.work-card,.contact-panel,.ministry-item');
+      const ruleObserver = 'IntersectionObserver' in window && !reduced ? new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('rule-visible');ruleObserver.unobserve(entry.target);}})}, {threshold:0.035,rootMargin:'0px 0px -16px 0px'}) : null;
+      ruleTargets.forEach((el)=>{
+        const st=getComputedStyle(el);const sides=['top','right','bottom','left'].filter(side=>parseFloat(st.getPropertyValue('border-'+side+'-width'))>0&&st.getPropertyValue('border-'+side+'-style')!=='none');
+        if(!sides.length)return;
+        const box=sides.length===4;
+        if(box){el.classList.add('rule-outline');el.style.setProperty('--rule-outline-color',st.borderTopColor);}
+        else{sides.forEach((side)=>{const ink=doc.createElement('span');ink.setAttribute('aria-hidden','true');ink.className='rule-ink rule-'+side;ink.style.setProperty('--rule-size',st.getPropertyValue('border-'+side+'-width'));el.classList.add('rule-draw','rule-has-'+side);el.appendChild(ink);});}
+        if(ruleObserver)ruleObserver.observe(el);else el.classList.add('rule-visible');
+      });
       /* ---------------- count up ---------------- */
       const counters = $$('[data-count]');
       if ('IntersectionObserver' in window && !reduced) {
