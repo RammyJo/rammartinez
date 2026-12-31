@@ -21,7 +21,7 @@
   <link rel="preload" href="/assets/merriweather-sans.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="/assets/lora.woff" as="font" type="font/woff" crossorigin>
   <script>try { const t=localStorage.getItem('rm-theme'); if(t==='light'||t==='dark') document.documentElement.dataset.theme=t; } catch(e) {}</script>
-  <link rel="stylesheet" href="/assets/portfolio.css?v=founder-20261231">
+  <link rel="stylesheet" href="/assets/portfolio.css?v=motion-20261231">
 </head>
 <body>
   <a class="skip-link sr-only" href="#page-content">Skip to content</a>
@@ -1047,7 +1047,7 @@
       }
 
       /* Animate separators independently from text, once as they enter view. */
-      const ruleTargets = $('.chapter-interlude,.founder-principles article,.editorial-project-title,.case-study,.principle,.footer-bottom,.skill,.chapter-ministry-line>div>span,.chapter-project-links>a,.chapter-priorities>span,.path-card,.now-card,.work-card,.contact-panel,.ministry-item');
+      const ruleTargets = $$('.chapter-interlude,.founder-principles article,.editorial-project-title,.case-study,.principle,.footer-bottom,.skill,.chapter-ministry-line>div>span,.chapter-project-links>a,.chapter-priorities>span,.path-card,.now-card,.work-card,.contact-panel,.ministry-item');
       const ruleObserver = 'IntersectionObserver' in window && !reduced ? new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('rule-visible');ruleObserver.unobserve(entry.target);}})}, {threshold:0.035,rootMargin:'0px 0px -16px 0px'}) : null;
       ruleTargets.forEach((el)=>{
         const st=getComputedStyle(el);const sides=['top','right','bottom','left'].filter(side=>parseFloat(st.getPropertyValue('border-'+side+'-width'))>0&&st.getPropertyValue('border-'+side+'-style')!=='none');
